@@ -749,13 +749,13 @@
   },
   "D03": {
     "plot": "D03",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "",
+    "staff": "Pris",
+    "plant": "Empty (空)",
+    "datePlanted": "2026-11-27",
     "estHarvest": "",
     "nextManure": "",
     "nextWeeding": "",
-    "uses": "",
+    "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
     "images": [
