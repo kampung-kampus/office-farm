@@ -113,6 +113,7 @@ input, select {
 .ready   { background: #e74c3c; }
 .weeding { background: #9b59b6; }
 .empty   { background: #95a5a6; }
+.drench  { background: #1abc9c; }
 
 .small {
   font-size: 13px;
@@ -132,6 +133,7 @@ input, select {
   align-items: center;
   margin-left: 10px;
   font-weight: bold;
+  flex-wrap: wrap;
 }
 
 .task-summary span {
@@ -189,6 +191,7 @@ input, select {
 .card-compact.st-weeding { border-top-color: #9b59b6; }
 .card-compact.st-growing { border-top-color: #2ecc71; }
 .card-compact.st-empty   { border-top-color: #95a5a6; background: #f4f4f4; }
+.card-compact.st-drench  { border-top-color: #1abc9c; }
 
 .compact-plot {
   font-weight: bold;
@@ -295,7 +298,7 @@ input, select {
 
   <a href="noticeboard.html" style="display:inline-block; padding:8px 16px; background:#2c7a3f; color:white; border-radius:5px; text-decoration:none; font-size:14px;">📋 Notice Board</a>
 
-  <!-- New codes added for Next week's harvest button -->
+  <!-- Next week's harvest button -->
   <button onclick="showNextWeekHarvest()"
     style="padding:8px 16px; background:#e67e22; color:white;
     border:none; border-radius:5px; cursor:pointer;
@@ -320,6 +323,7 @@ input, select {
     <option value="ready">Harvest Ready</option>
     <option value="soon">Manuring Soon</option>
     <option value="weeding">Weeding Needed</option>
+    <option value="drench">Soil Drench Ready</option>
     <!--<option value="empty">Empty</option>-->
   </select>
 
@@ -332,6 +336,7 @@ input, select {
     <span id="taskHarvest">🔴 0 Harvest Ready</span>
     <span id="taskManure">🟡 0 Manure Today</span>
     <span id="taskWeeding">🟣 0 Weeding Needed</span>
+    <span id="taskDrench">🟢 0 Soil Drench Ready</span>
   </div>
 
 </div>
@@ -351,11 +356,24 @@ let farmData = {};
    FIX 1 : .includes("empty") catches "Empty (空)"
    FIX 2 : isNaN() guards prevent NaN arithmetic
            on plots that have no dates yet
+   NEW   : Soil Drench Ready — shown when plot is
+           empty AND soilDrench date is today or past
 ───────────────────────────────────────────── */
 function getStatus(data) {
   const today = new Date();
+  today.setHours(0, 0, 0, 0);
 
-  if (!data.plant || data.plant.trim() === "" || data.plant.toLowerCase().includes("empty")) {
+  const isEmptyPlot = !data.plant || data.plant.trim() === "" ||
+                      data.plant.toLowerCase().includes("empty");
+
+  if (isEmptyPlot) {
+    // Check if Soil Drench date is set and due
+    if (data.soilDrench && data.soilDrench.trim() !== "") {
+      const drench = new Date(data.soilDrench + "T00:00:00");
+      if (!isNaN(drench) && drench <= today) {
+        return { text: "Soil Drench Ready", class: "drench", priority: 1 };
+      }
+    }
     return { text: "Empty Plot", class: "empty", priority: 0 };
   }
 
@@ -486,16 +504,18 @@ function renderPhysicalGroup(container, groupItems, label, splitAt, rowsInCol) {
 
 
 function updateTaskSummary(items) {
-  let harvest = 0, manure = 0, weeding = 0;
+  let harvest = 0, manure = 0, weeding = 0, drench = 0;
   items.forEach(item => {
     const s = getStatus(item);
     if (s.class === "ready")   harvest++;
     if (s.class === "soon")    manure++;
     if (s.class === "weeding") weeding++;
+    if (s.class === "drench")  drench++;
   });
   document.getElementById("taskHarvest").innerText = "🔴 " + harvest + " Harvest Ready";
   document.getElementById("taskManure").innerText  = "🟡 " + manure  + " Manure Today";
   document.getElementById("taskWeeding").innerText = "🟣 " + weeding + " Weeding Needed";
+  document.getElementById("taskDrench").innerText  = "🟢 " + drench  + " Soil Drench Ready";
 }
 
 
@@ -567,7 +587,7 @@ function render() {
 }
 
 
-// New codes added for Next week harvest //
+// Next week harvest //
 function showNextWeekHarvest() {
 
   // ── Work out next Monday and next Sunday ──
@@ -720,7 +740,7 @@ load();
 </script>
 
 
-<!-- New codes added for Next Week Harvest Modal -->
+<!-- Next Week Harvest Modal -->
 <div id="harvestModal" style="display:none; position:fixed; top:0; left:0;
   width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1000;
   align-items:center; justify-content:center;">
@@ -776,3 +796,4 @@ load();
 
 </body>
 </html>
+
