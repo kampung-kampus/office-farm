@@ -739,20 +739,20 @@
   },
   "C14": {
     "plot": "C14",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-01",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2026-12-08",
+    "staff": "KK",
+    "plant": "Choy sum (菜心)",
+    "datePlanted": "2026-11-03",
+    "estHarvest": "2026-11-28",
+    "nextManure": "2026-11-29",
+    "nextWeeding": "2026-11-16",
+    "uses": "Stir-fried or steamed leafy vegetable.",
+    "funFact": "Popular in Cantonese cuisine; flowers are edible too.",
+    "botanical": "Brassica rapa",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum3.jpg"
     ]
   },
   "D01": {
