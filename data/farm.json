@@ -307,24 +307,6 @@
   },
   "B06": {
     "plot": "B06",
-    "staff": "Mrs Tang",
-    "plant": "Empty (空)",
-    "datePlanted": "2026-10-30",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "Empty plots",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "",
-    "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
-    ]
-  },
-  "B07": {
-    "plot": "B07",
     "staff": "",
     "plant": "Empty",
     "datePlanted": "",
@@ -335,6 +317,24 @@
     "funFact": "",
     "botanical": "",
     "soilDrench": "2026-12-08",
+    "images": [
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+    ]
+  },
+  "B07": {
+    "plot": "B07",
+    "staff": "KK",
+    "plant": "Empty (空)",
+    "datePlanted": "2026-11-19",
+    "estHarvest": "",
+    "nextManure": "",
+    "nextWeeding": "",
+    "uses": "Empty plots",
+    "funFact": "",
+    "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
