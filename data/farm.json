@@ -10,6 +10,7 @@
     "uses": "Stir-fried or pickled leafy vegetable.",
     "funFact": "Pungent flavor; seeds used for mustard condiment.",
     "botanical": "Brassica juncea",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens2.jpg",
@@ -27,6 +28,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -44,6 +46,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -61,6 +64,7 @@
     "uses": "Germinating  seeds and preparing a variety  of  saplings for planting.",
     "funFact": "Nursery is like a  childcare centre protecting  and nurturing  the young plants. Saplings are kept in the nursery  until they are ready to be moved to the main plots for planting. ",
     "botanical": "Houses miscellaneous plants",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/nurseryaplacewherebabyseedsandsproutsgrowbig1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/nurseryaplacewherebabyseedsandsproutsgrowbig2.jpg",
@@ -78,6 +82,7 @@
     "uses": "Cooked in curries, grilled, or roasted",
     "funFact": "Botanically a berry; comes in many shapes and colors.",
     "botanical": "Solanum melongena",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal2.jpg",
@@ -95,6 +100,7 @@
     "uses": "Flavoring herb for laksa and soups.",
     "funFact": "Use in Vietnam by monks to lower libido",
     "botanical": "Persicaria odorata",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/laksaleaf1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/laksaleaf2.jpg",
@@ -112,6 +118,7 @@
     "uses": "Leafy vegetable, eaten stir-fried or in soups. ",
     "funFact": "Ancient grain family; leaves rich in iron and calcium",
     "botanical": "Amaranthus",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam2.jpg",
@@ -120,15 +127,16 @@
   },
   "A08": {
     "plot": "A08",
-    "staff": "Pris",
-    "plant": "Empty (空)",
+    "staff": "",
+    "plant": "Empty",
     "datePlanted": "",
     "estHarvest": "",
     "nextManure": "",
     "nextWeeding": "",
-    "uses": "Empty plots",
+    "uses": "",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "2026-12-08",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -146,6 +154,7 @@
     "uses": "Cooking: The leaves and tender stems are  sauteed, steamed, or boiled. Thickening Agent: Because of its mucilaginous  often added to soups and stews to naturally thicken the liquid.",
     "funFact": "Not a True Spinach. It contains over three times more Vitamin C than regular spinach and more Vitamin A than kale.",
     "botanical": "Talinum fruticosum. Note that Basella alba (Malabar spinach) is sometimes also referred to as Ceylon spinach.",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach2.jpg",
@@ -163,6 +172,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -180,6 +190,7 @@
     "uses": "Cooking: The leaves and tender stems are  sauteed, steamed, or boiled. Thickening Agent: Because of its mucilaginous  often added to soups and stews to naturally thicken the liquid.",
     "funFact": "Not a True Spinach. It contains over three times more Vitamin C than regular spinach and more Vitamin A than kale.",
     "botanical": "Talinum fruticosum. Note that Basella alba (Malabar spinach) is sometimes also referred to as Ceylon spinach.",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach2.jpg",
@@ -197,6 +208,7 @@
     "uses": "Eaten raw in salads or wraps.",
     "funFact": "Ancient Roman delicacy; grows quickly.",
     "botanical": "Lactuca sativa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce2.jpg",
@@ -214,6 +226,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -231,6 +244,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -248,6 +262,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "1970-01-01",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -265,6 +280,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -282,6 +298,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -299,6 +316,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -316,6 +334,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -333,6 +352,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -350,6 +370,7 @@
     "uses": "Stir-fried or pickled leafy vegetable.",
     "funFact": "Pungent flavor; seeds used for mustard condiment.",
     "botanical": "Brassica juncea",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens2.jpg",
@@ -367,6 +388,7 @@
     "uses": "Stir-fried or steamed leafy vegetable.",
     "funFact": "Popular in Cantonese cuisine; flowers are edible too.",
     "botanical": "Brassica rapa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
@@ -384,6 +406,7 @@
     "uses": "Stir-fried or steamed leafy vegetable.",
     "funFact": "Popular in Cantonese cuisine; flowers are edible too.",
     "botanical": "Brassica rapa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
@@ -401,6 +424,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -418,6 +442,7 @@
     "uses": "Stir-fried or boiled vegetable",
     "funFact": "Grows in water; popular in Southeast Asia.",
     "botanical": "Ipomoea aquatica",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong2.jpg",
@@ -435,6 +460,7 @@
     "uses": "Stir-fried or boiled vegetable",
     "funFact": "Grows in water; popular in Southeast Asia.",
     "botanical": "Ipomoea aquatica",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong2.jpg",
@@ -452,6 +478,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -469,6 +496,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -486,6 +514,7 @@
     "uses": "Stir-fried or steamed leafy vegetable.",
     "funFact": "Popular in Cantonese cuisine; flowers are edible too.",
     "botanical": "Brassica rapa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
@@ -503,6 +532,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -520,6 +550,7 @@
     "uses": "Stir-fried or pickled leafy vegetable.",
     "funFact": "Pungent flavor; seeds used for mustard condiment.",
     "botanical": "Brassica juncea",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens2.jpg",
@@ -537,6 +568,7 @@
     "uses": "Eaten raw in salads or wraps.",
     "funFact": "Ancient Roman delicacy; grows quickly.",
     "botanical": "Lactuca sativa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce2.jpg",
@@ -554,6 +586,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -571,6 +604,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -588,6 +622,7 @@
     "uses": "Stir-fried or steamed leafy vegetable.",
     "funFact": "Popular in Cantonese cuisine; flowers are edible too.",
     "botanical": "Brassica rapa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
@@ -605,6 +640,7 @@
     "uses": "Stir-fried or steamed leafy vegetable.",
     "funFact": "Popular in Cantonese cuisine; flowers are edible too.",
     "botanical": "Brassica rapa",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
@@ -622,6 +658,7 @@
     "uses": "Stir-fried or steamed vegetable",
     "funFact": "Thick stems and leaves; flowers edible too.",
     "botanical": "Brassica oleracea",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
@@ -639,6 +676,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -656,6 +694,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -673,6 +712,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -690,6 +730,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -707,6 +748,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -724,6 +766,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -741,6 +784,7 @@
     "uses": "Stir-fried or steamed vegetable",
     "funFact": "Thick stems and leaves; flowers edible too.",
     "botanical": "Brassica oleracea",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
@@ -758,6 +802,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -775,6 +820,7 @@
     "uses": "Food and Drinks: The pulpy, seedy interior is eaten fresh, squeezed into juices, or used in desserts like ice cream, mousses, and jams.  The fruit is rich in Vitamin C, antioxidants, and dietary fiber, while the rind is a great source of natural pectin.",
     "funFact": "The name \"passion\" comes from the Christian Passion of Jesus Christ. 17th-century missionaries in South America used the flower's unique parts to symbolize the crucifixion and the wounds of Christ. Passion fruit tastes best and is sweetest when the outer skin turns slightly shriveled and wrinkled",
     "botanical": "Passiflora edulis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit2.jpg",
@@ -792,6 +838,7 @@
     "uses": "Food and Drinks: The pulpy, seedy interior is eaten fresh, squeezed into juices, or used in desserts like ice cream, mousses, and jams.  The fruit is rich in Vitamin C, antioxidants, and dietary fiber, while the rind is a great source of natural pectin.",
     "funFact": "The name \"passion\" comes from the Christian Passion of Jesus Christ. 17th-century missionaries in South America used the flower's unique parts to symbolize the crucifixion and the wounds of Christ. Passion fruit tastes best and is sweetest when the outer skin turns slightly shriveled and wrinkled",
     "botanical": "Passiflora edulis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit2.jpg",
@@ -809,6 +856,7 @@
     "uses": "Tubers eaten roasted, boiled, or fried.",
     "funFact": "Leaves edible too; highly nutritious root crop.",
     "botanical": "Ipomoea batatas",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/sweetpotato1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/sweetpotato2.jpg",
@@ -826,6 +874,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -843,6 +892,7 @@
     "uses": "Can be eaten raw or cooked or stems can be pickled  in vinegar or spices.",
     "funFact": "In Chinese folklore and traditional medicine, it is known as Ma Chi Xian and nicknamed the \"vegetable for long life\" due to its dense nutrient profile. A nutritious plant that is high in omega-3 fatty acids.",
     "botanical": "Portulaca oleracea.",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane2.jpg",
@@ -860,6 +910,7 @@
     "uses": "Stir-fried or steamed vegetable.",
     "funFact": "Tender leaves; popular in Chinese cooking.",
     "botanical": "Brassica rapa subsp. chinensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
@@ -877,6 +928,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -894,6 +946,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -911,6 +964,7 @@
     "uses": "Empty plots",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
@@ -928,6 +982,7 @@
     "uses": "Stir-fried or steamed vegetable",
     "funFact": "Thick stems and leaves; flowers edible too.",
     "botanical": "Brassica oleracea",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
@@ -945,6 +1000,7 @@
     "uses": "",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/herbsassorted1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/herbsassorted2.jpg",
@@ -962,6 +1018,7 @@
     "uses": "Adds spice to dishes, sauces, and pickles.",
     "funFact": "Tiny but extremely hot; boosts metabolism.",
     "botanical": "Capsicum frutescens",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslanechilliroselle1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslanechilliroselle2.jpg",
@@ -979,6 +1036,7 @@
     "uses": "Sericulture (Silk Production): White mulberry leaves serve as the primary, indispensable food source for silkworms.Culinary Arts: The sweet, tart fruits are eaten fresh or processed into jams, juices, wines, pies, and tarts.Traditional Medicine: Practitioners of Traditional Chinese Medicine use the root bark, leaves, and fruit to address coughs, fever, and blood sugar regulation.",
     "funFact": "Not a True Berry: Botanically speaking, a mulberry is not a berry at all but a \"multiple fruit\" formed from a cluster of independent flowers.Super-Sonic Pollen: The flowers of the white mulberry tree can fire pollen at over half the speed of sound, making it one of the fastest movements in the plant kingdom.",
     "botanical": "Morus",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mugwort1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mugwort2.jpg",
@@ -996,6 +1054,7 @@
     "uses": "Ornamental: A highly popular outdoor hedge or patio container plant in tropical and subtropical regions, and a coveted novelty houseplant in colder climates.",
     "funFact": "Thomas Edison historically experimented with this plant alongside hundreds of others while trying to source a domestic alternative for natural rubber.",
     "botanical": "Acalypha hispida",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail2.jpg",
@@ -1013,6 +1072,7 @@
     "uses": "Wound Healing: Often called the \"soldier's herb,\" the leaves are applied topically to minor wounds, insect bites, and ulcers to stop bleeding and ward off infections",
     "funFact": "According to legend, the plant gets its name from a wounded 19th-century Spanish soldier named Matico. After learning from local Indigenous tribes in Peru that applying the plant's leaves to his battle wounds stopped the bleeding, the herb quickly gained the nickname soldier's herb",
     "botanical": "Piper aduncum",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico2.jpg",
@@ -1030,6 +1090,7 @@
     "uses": "Culinary: The fruit rind and soft flesh are edible. Sweet varieties are eaten fresh (sometimes dipped in chili salt), while sour varieties are stewed, candied, or used as souring agents in dishes like Filipino sinigang or ginataang santol and Thai curries.",
     "funFact": "The Toxic Seed Hazard: While the fluffy white pulp is delicious, the large seeds are toxic and must not be swallowed. Swallowing them whole has caused severe intestinal obstruction, occasionally requiring abdominal surgery.",
     "botanical": "Sandoricum koetjape",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol2.jpg",
@@ -1047,6 +1108,7 @@
     "uses": "Medicinal Applications: The leaves are widely used in poultices and decoctions to treat joint pain, rheumatism, and sprains. In Traditional Chinese Medicine (TCM) and Ayurveda, extracts are used to address colds, headaches, skin conditions, and respiratory issues.",
     "funFact": "The name \"chaste tree\" stems from the ancient Greek and medieval belief that potions made from the plant acted as an anaphrodisiac. Historically, monks were said to chew the leaves or sleep on beds of the plant to help maintain their vows of celibacy, leading to its alternative nickname, \"Monk's pepper\"",
     "botanical": "Vitex trifolia L",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree2.jpg",
@@ -1064,6 +1126,7 @@
     "uses": "Fresh Consumption: Eaten raw as a thirst-quenching snack, often sprinkled with salt or chili, or sliced into tropical fruit salads",
     "funFact": "Super Hydrating: The fruit consists of up to 91% water, making it an excellent natural hydrator during hot weather",
     "botanical": "Syzygium aqueum",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu2.jpg",
@@ -1081,6 +1144,7 @@
     "uses": "Cosmetics & Body Art: The leaves are dried, milled, and mixed with water to create a paste (mehndi) used for temporary skin tattoos and permanent hair dyeing",
     "funFact": "Ancient Egyptians used henna paste to stain the hair and fingernails of mummies before burial. The pigment was believed to offer protection and symbolize purification for the afterlife.",
     "botanical": "Lawsonia inermis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna2.jpg",
@@ -1098,6 +1162,7 @@
     "uses": "Natural Dye: The leaves and stems contain a compound called indican, which has been used for centuries to produce the famous natural blue dye known as \"Assam Indigo\".Traditional Medicine: The rhizomes, roots, and leaves are staples in traditional Chinese medicine (known as Nan Ban Lan Gen or Qingdai). They are used to make herbal decoctions and poultices for their anti-inflammatory, detoxifying, and antiviral properties.",
     "funFact": " Historically, indigenous cultures combined the blue dye extracted from its twigs with turmeric to create green dyes, or with safflower to create rich purple hues.",
     "botanical": "Strobilanthes cusia",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell2.jpg",
@@ -1115,6 +1180,7 @@
     "uses": "Culinary: The juicy seeds (arils) are eaten fresh, used to top salads/desserts, or pressed for juice. The juice is also boiled down into grenadine syrup. Highly valued for its antioxidant, anti-inflammatory, and antimicrobial properties. The arils are an excellent source of vitamin C, vitamin K, folate, and dietary fiber.",
     "funFact": "The French word for pomegranate is \"pomme-grenade,\" which literally translates to \"seeded apple\". This fruit inspired the name and design of the hand grenade!",
     "botanical": "Punica granatum",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate2.jpg",
@@ -1132,6 +1198,7 @@
     "uses": "Culinary: The translucent, sweet-tart aril is primarily consumed fresh, but it is also used in fruit salads, jams, jellies, and desserts.Industrial & Cooking: The seeds are rich in fats and oils used in soap manufacturing, candle making, and cooking oil. The roasted seeds are also eaten as a snack in some cultures",
     "funFact": "The Origin of the Name: The word rambutan comes from the Malay-Indonesian word rambut, which translates to \"hair\". This perfectly describes the fruit's unique, hairy-looking exterior.",
     "botanical": "Nephelium lappaceum L.",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan2.jpg",
@@ -1149,6 +1216,7 @@
     "uses": "Culinary: Often called the \"Queen of the Lemon Herbs,\" it is used to flavor teas, baked goods, sauces, and dressings. It is a popular, acid-free substitute for lemon fruit in milk-based desserts like cheesecake or ice cream, as it won't curdle the milk.Health & Wellness: The leaves are rich in citral (the compound giving it the lemon scent), offering natural antiseptic, antifungal, and antibacterial properties.",
     "funFact": "More lemony than lemon: It contains up to 98% citral, making its natural citrus fragrance and flavor significantly more potent than actual lemons.",
     "botanical": "Backhousia citriodora ",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle2.jpg",
@@ -1166,6 +1234,7 @@
     "uses": "Fruit consumption: Eaten fresh, blended into milkshakes, or used in desserts like mousses. It is rich in calories, dietary fiber, and vitamins A and B.Latex harvesting: The bark and all parts of the tree exude a milky, gummy sap called chicle. This was the original, primary base for commercial chewing gum and was historically chewed by the Aztecs",
     "funFact": "Chiku fruits are notorious for their sticky latex content when unripe, which creates an astringent, gummy texture. As the fruit ripens, the latex dissipates, leaving a flavor that has been described as a delicious combination of pear, brown sugar, and cinnamon.",
     "botanical": "Manilkara zapota",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku2.jpg",
@@ -1183,6 +1252,7 @@
     "uses": "Medicinal & Folk Remedies: In traditional medicine throughout Southeast Asia, fresh leaves are crushed to ease inflammation, dermatitis, and insect or snake bites. Decoctions and poultices are also applied to minor skin irritations and cold sores.",
     "funFact": "The plant’s Latin specific epithet, lupulina, means \"wolf.\" It was given this name because its dense, overlapping flower bracts resemble the unrelated European hop vine (Humulus lupulus). ",
     "botanical": "Barleria lupulina Lindl.",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead2.jpg",
@@ -1200,6 +1270,7 @@
     "uses": "Ornamental Landscaping: Frequently planted as a low, formal hedge or small privacy screen in tropical and subtropical gardens.Bonsai Cultivation: Its small leaves, woody branches, and natural tolerance for heavy trimming make it a favorite choice for shaping into traditional bonsai.",
     "funFact": "Not a True Holly: Its leaves look like holly with their spiny-toothed margins, which is where it gets its common name, but it belongs to an entirely different plant family.Edible Berries: The flowers (which range from white to pink) develop into edible berries, which can be eaten raw or cooked into jellies and tarts",
     "botanical": "Malpighia coccigera",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly2.jpg",
@@ -1217,6 +1288,7 @@
     "uses": "Noni Juice: The ripened, fermented fruit is pressed into juice, heavily marketed globally as a nutrient-dense dietary supplement and antioxidant booster.Traditional Medicine: For over 2,000 years across Polynesia and Southeast Asia, different parts of the plant were used to treat gastrointestinal distress, infections, pain, and skin inflammation.Natural Dyes: The bark contains a red pigment, and roots yield a bright yellow pigment historically used to dye fabrics and paper.",
     "funFact": "Strong Odor: As the fruit ripens, it emits a foul, pungent smell resembling strong, stinky cheese or vomit, giving it the nickname \"cheese fruit\" or \"vomit fruit\".Survival Food: Because the tree thrives in harsh coastal sands, volcanic terrain, and drought conditions, it is historically known as \"starvation fruit\" used by islanders during periods of famine",
     "botanical": "Morinda citrifolia",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni2.jpg",
@@ -1234,6 +1306,7 @@
     "uses": "Culinary: The fruit is high in starch and eaten fresh (often with a dash of salt, pepper, or lemon juice). It is incredibly popular for blending into rich, custardy milkshakes, smoothies, and ice creams, or for baking into pies and cupcakes.",
     "funFact": "During World War II, British pilots and crewmen training in the Bahamas developed a massive fondness for the fruit and bought out all the supply they could find in local markets.",
     "botanical": "Pouteria campechiana",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit2.jpg",
@@ -1251,6 +1324,7 @@
     "uses": "Leaves: Known as one of the most nutrient-dense foods on earth. They are cooked like spinach or dried and ground into a powder for use in smoothies and teas.",
     "funFact": "Nutritional Super-Punch: Ounce for ounce, moringa leaves are said to provide 7 times more vitamin C than oranges, 10 times more vitamin A than carrots, and 17 times more calcium than milk.",
     "botanical": "Moringa oleifera",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa2.jpg",
@@ -1268,6 +1342,7 @@
     "uses": "Culinary Preserves: The mature fruits are highly acidic and astringent when eaten fresh, so they are rarely consumed raw. They are popularly cooked with generous amounts of sugar to make jams, syrups, jellies, and tarts",
     "funFact": "Not a True Plum: Despite its name, the Batoko plum is actually a berry. It belongs to the willow family (Salicaceae), rather than being related to the traditional stone-fruit plums (genus Prunus )",
     "botanical": "Flacourtia inermis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum2.jpg",
@@ -1285,6 +1360,7 @@
     "uses": "Food & Confectionery: The seeds (cacao beans) are fermented, dried, and roasted to create cocoa mass, which is the foundation of all chocolate products",
     "funFact": "Tiny Pollinators: The tree's pale, intricate flowers are not pollinated by bees. Instead, they rely exclusively on tiny biting midges (Forcipomyia flies).Fruit Makeup: Inside each football-shaped pod, the seeds are surrounded by a sweet, sticky white pulp that is delicious to eat raw.",
     "botanical": "Theobroma cacao",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree2.jpg",
@@ -1302,6 +1378,7 @@
     "uses": "Fresh Eating: The fruit is typically eaten fresh; it is scooped out and best served chilled.",
     "funFact": "The \"Star\" Pattern: When the fruit is sliced in half horizontally, the core and seeds create a beautiful, distinct star-like pattern.",
     "botanical": "Chrysophyllum cainito",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple2.jpg",
@@ -1319,6 +1396,7 @@
     "uses": "Fresh Consumption: The snow-white, segmented interior flesh (aril) is juicy and tastes like a blend of peach, citrus, and vanilla.Desserts & Beverages: Used globally to make jams, sorbets, ice creams, and jellies.Traditional Medicine: The thick, deep-purple rind (pericarp) is dried and used in folk and Ayurvedic medicine to treat diarrhea, dysentery, skin infections, and wounds.Nutritional Supplements:",
     "funFact": "Royal Nickname: The fruit earned its moniker, the \"Queen of Fruits,\" largely due to a legendary (though unverified) tale that Queen Victoria offered a reward to anyone who could bring her a fresh mangosteen.The \"King and Queen\": In Southeast Asia, it is the perfect pairing for the durian, which is dubbed the \"King of Fruits\". Eating mangosteen is traditionally said to have a cooling effect that neutralizes the \"heaty\" properties of durian.",
     "botanical": "Garcinia mangostana",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen2.jpg",
@@ -1336,6 +1414,7 @@
     "uses": "Culinary: The mushroom-flavored flowers are a popular, quirky addition to fresh salads. The tough flower spikes can also be used as a seasoning in soups and stews much like a bay leaf.Traditional Medicine: Historically used by indigenous and folk healers as a \"cooling tonic\". Leaves are frequently steeped into teas or decoctions to help soothe gastrointestinal discomfort, clear respiratory issues, and promote relaxation",
     "funFact": "It tastes like mushrooms: The tiny, delicate flowers can be eaten raw and have a surprisingly distinct, earthy, mushroom-like flavor.It has a beer connection: The common name \"porterweed\" comes from the dark, foamy, beer-like infusion that can be made from brewing its leaves.",
     "botanical": "Stachytarpheta jamaicensis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/blueporterweed1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/blueporterweed2.jpg",
@@ -1353,6 +1432,7 @@
     "uses": "Sericulture (Silk Production): White mulberry leaves serve as the primary, indispensable food source for silkworms.Culinary Arts: The sweet, tart fruits are eaten fresh or processed into jams, juices, wines, pies, and tarts.Traditional Medicine: Practitioners of Traditional Chinese Medicine use the root bark, leaves, and fruit to address coughs, fever, and blood sugar regulation.",
     "funFact": "Not a True Berry: Botanically speaking, a mulberry is not a berry at all but a \"multiple fruit\" formed from a cluster of independent flowers.Super-Sonic Pollen: The flowers of the white mulberry tree can fire pollen at over half the speed of sound, making it one of the fastest movements in the plant kingdom.",
     "botanical": "Morus",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mugwort1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mugwort2.jpg",
@@ -1370,6 +1450,7 @@
     "uses": "Medicinal Infusions: In the Philippines, the leaves are widely boiled to create a medicinal tea used to treat coughs, diarrhea, colic, and dysentery",
     "funFact": "Namesake Origins: It gets its name from the Fujian Province in southeastern China (often spelled Fukien in the past), where it has been grown for centuries and is mentioned in literature dating back to the Tang Dynasty.",
     "botanical": "Carmona microphylla",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/fukientea1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/fukientea2.jpg",
@@ -1387,6 +1468,7 @@
     "uses": "Edible Greens: Highly nutritious and packed with protein and vitamins. The tender leaves are frequently boiled, stir-fried, or used as a nutrient-dense spinach substitute in soups, quiches, and omelettes. The flowers can be eaten raw in salads.",
     "funFact": "Explosive Seed Pods: The plant produces seed pods that, when ripe and dry, split in half explosively to fling their seeds out into the surrounding area.It’s Not Actually Chinese: Despite its common name, the Chinese Violet is native to sub-Saharan Africa and India",
     "botanical": "Asystasia gangetica ",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineseviolet1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineseviolet2.jpg",
@@ -1404,6 +1486,7 @@
     "uses": "Folk Medicine: Traditionally crushed, boiled, or dried to create herbal teas and poultices. It is empirically used to lower blood pressure, reduce cholesterol, manage diabetes, and heal wounds",
     "funFact": "It’s Not Actually an Onion: Despite resembling shallots with its red skin and white rings, the Dayak onion belongs to the iris family (the same family as saffron) rather than the allium family.Evening Bloomers: The plant produces small, delicate five-petaled white or yellow flowers that bloom in the late afternoon and stay open for only a few hours.",
     "botanical": "Eleutherine palmifolia",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/dayakonion1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/dayakonion2.jpg",
@@ -1421,6 +1504,7 @@
     "uses": "Fresh Consumption: Eaten fresh out of hand when absolutely ripe (deep red or near-black) to avoid its bitter, resinous under-ripe tang.",
     "funFact": "Folk Remedies: Teas made from the leaves are used as a folk treatment for stomachaches, colic, bronchitis, and heartburn.Blood Pressure: Traditional extracts have been studied for their natural antihypertensive properties.",
     "botanical": "Eugenia uniflora L.",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/surinamcherry1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/surinamcherry2.jpg",
@@ -1438,6 +1522,7 @@
     "uses": "The tree is primarily valued for its bright red-orange seeds, which provide a versatile natural pigment called annatto.Natural Food Coloring: It is one of the world's most common natural dyes, used to give cheese (like Cheddar), butter, margarine, ice cream, and rice their yellow or orange hues.",
     "funFact": "The Name Origin: The \"lipstick tree\" nickname comes from indigenous people in Central and South America using the seed pulp as a natural cosmetic and body paint for ceremonies.Ancient Sunscreen: The Mayans and Aztecs used the pigment not just for color, but as a natural sunscreen and insect repellent.",
     "botanical": "Bixa orellana",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lipsticktree1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lipsticktree2.jpg",
@@ -1455,6 +1540,7 @@
     "uses": "Used in drinks, marinades, and desserts",
     "funFact": "Prevented scurvy in sailors; highly acidic fruit.",
     "botanical": "Citrus × aurantiifolia",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kaffirlime1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kaffirlime2.jpg",
@@ -1472,6 +1558,7 @@
     "uses": "Traditional Medicine: In Southeast Asia (especially Malaysia and Singapore), the raw or boiled leaves are used in folk medicine to treat cancer, rheumatism, gastric pain, and ulcers.Edible Fruits & Leaves: The fleshy, top-shaped yellow fruits are edible (though quite sour) and can be used in chili pastes or cocktails. The leaves can also be eaten raw in small quantities or used to make tea",
     "funFact": "A Cactus with Leaves: Unlike nearly all other cacti, the Rose Cactus does not drop its leaves; it retains large, glossy green leaves year-round.Ancient Ancestry: Because it retains true leaves, it is considered a \"primitive\" or non-succulent cactus. It is basically an evolutionary stepping stone between normal leafy shrubs and desert cacti!",
     "botanical": "Leuenbergeria bleo",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rosecactus1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rosecactus2.jpg",
@@ -1489,6 +1576,7 @@
     "uses": "Herbal Tea: The leaves are traditionally harvested, dried, and brewed into an herbal beverage commonly known as Java Tea.Kidney & Urinary Health: Valued in Southeast Asian traditional medicine for its diuretic properties. It is widely used to promote kidney function, help flush out toxins, and support urinary tract health",
     "funFact": "Pollinator Magnet: The unique, protruding stamens of the Cat's Whiskers plant are perfectly structured for \"buzz pollination,\" drawing in numerous insects and solitary native bees (such as the blue-banded bee)",
     "botanical": "Orthosiphon aristatus",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/catwhisker1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/catwhisker2.jpg",
@@ -1506,6 +1594,7 @@
     "uses": "1 Turmeric,  2 Black Turmeric,  3 Shell Ginger,   4 Shampoo Ginger,   5 Mango Ginger,   6 Torch Ginger,   7 Blue Ginger,  8 Butterfly Ginger Lily,  9 Crepe Ginger,  10 Red Button Ginger",
     "funFact": "1 Turmeric: Standard culinary spice used for vibrant yellow coloring in curries, anti-inflammatory supplements, and natural textiles dyes.  2 Black Turmeric: Rare medicinal root applied as a topical paste for sprains, snakebites, and cosmetic face masks.  3 Shell Ginger: Ornamental plant utilized for wrapping foods, brewing traditional herbal teas, and antioxidant skin care.  4 Shampoo Ginger: Sap from the flower cones serves as a natural, fragrant hair cleanser and scalp moisturizer.  5 Mango Ginger: Distinct raw-mango flavored rhizome ideal for fresh pickles, chutneys, and soothing digestive issues.   6 Torch Ginger: Edible pink flower buds highly prized as an aromatic ingredient in Southeast Asian salads, laksa, and curries.  7 Blue Ginger: Native Galangal variety primarily used to add a sharp, citrusy-earthy bite to Thai pastes and Indonesian dishes. 8 Butterfly Ginger Lily : Known for their intense, sweet fragrance, the fresh flowers are edible and frequently used as an aromatic garnish in salads, teas, and desserts. 9 Crepe Ginger: Multiple parts of the plant, including the flowers, leaves, shoots, and rhizomes, are safely consumed in traditional Southeast Asian and Indian cooking. 10 Red Button Ginger: Yes, red button ginger is edible, particularly its bright yellow flowers and the surrounding red cone-shaped bracts.",
     "botanical": "Turmeric: Curcuma longa,  Black Turmeric: Curcuma caesia,  Shell Ginger: Alpinia zerumbet,  Shampoo Ginger: Zingiber zerumbet,  Mango Ginger: Curcuma amada,  Torch Ginger: Etlingera elatior,  Blue Ginger: Alpinia galanga, Butterfly Ginger Lily: Hedychium coronarium, Crepe ginger: Cheilocostus speciosus , Red button ginger:  Costus woodsonii",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/spices1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/spices2.jpg",
@@ -1523,6 +1612,7 @@
     "uses": "Culinary: The leaves are a staple leafy vegetable in many West and Central African cuisines (most famously in the Nigerian dish Ofe Onugbu). Because of their pungency, they are repeatedly squeezed and washed to remove excess bitterness before being added to stews.Traditional Medicine: The juice and leaf extracts are consumed as tonics or teas to alleviate malaria, control blood sugar in diabetics, and boost digestion.",
     "funFact": "Domestic Applications: The strong, bitter woody stems are frequently broken down and used as natural \"chewing sticks\" to maintain dental hygiene and ward off mouth infections.",
     "botanical": "Vernonia amygdalina ",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bitterleaf1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bitterleaf2.jpg",
@@ -1540,6 +1630,7 @@
     "uses": "Skin Healing: It is widely known as the \"ringworm bush\". Crushed fresh leaves or sap contain chrysophanic acid, which naturally fights fungal infections like ringworm, athlete's foot, and eczema when applied topically.",
     "funFact": "The candle bush gets its name because its unopened bright-yellow flower spikes resemble giant, glowing, waxy candles!",
     "botanical": "Senna alata",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/candlebush1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/candlebush2.jpg",
@@ -1557,6 +1648,7 @@
     "uses": "Culinary: Tubers are a rich source of complex carbohydrates and are eaten baked, boiled, mashed, or pounded into fufu. Purple varieties (Dioscorea alata) are prized for making desserts and ice cream.Nutritional: They provide high levels of dietary fiber, vitamin C, potassium, and B-complex vitamins.Medicinal: Yam tubers contain a compound called diosgenin. This plant steroid is widely used in the pharmaceutical industry to synthesize steroidal hormones, including those used in birth control pills",
     "funFact": "Not Sweet Potatoes! In the United States, orange-fleshed sweet potatoes are frequently mislabeled and sold as \"yams\". True yams are starchy with a bark-like, rough skin, whereas sweet potatoes are much sweeter and have a thin, smooth skin.",
     "botanical": "Dioscorea alata",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/trueyam1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/trueyam2.jpg",
@@ -1574,6 +1666,7 @@
     "uses": "Insect Repellent: The oil contains natural compounds (like citronellal, geraniol, and limonene) that mask human odors, effectively deterring mosquitoes and other biting bugs [1].Aromatherapy: Used in diffusers to create a calming, refreshing atmosphere and to help relieve mental fatigue.Skincare & Cosmetics: Diluted into soaps, lotions, and massage oils [2]. It has natural antifungal and antibacterial properties that help cleanse the skin.",
     "funFact": "Not a single plant: People often assume citronella is a specific plant, but it is actually a tall, clumping grass similar to lemongrass",
     "botanical": "Cymbopogon",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/citronella1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/citronella2.jpg",
@@ -1591,6 +1684,7 @@
     "uses": "Culinary & Beverages: The soft, white flesh is blended into refreshing smoothies, juices, ice creams, and jams. It has a unique flavor often described as a mix of strawberry, pineapple, and citrus.Traditional Medicine: In many tropical regions, teas made from the leaves and bark are used to treat ailments like inflammation, fevers, and insomnia.v",
     "funFact": "Electric Leaves: The leaves and roots of the soursop tree are known to contain chemical compounds (annonacins) that are highly toxic to certain pests. Studies have shown they can even disrupt the nervous systems of small insects.",
     "botanical": "Annona muricata",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/soursop1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/soursop2.jpg",
@@ -1608,6 +1702,7 @@
     "uses": "This plant is a powerhouse in traditional medicine and regional cuisines across South and Southeast Asia:Medicinal Tea: The leaves are frequently brewed into a health-promoting tea, particularly in Thailand, to manage conditions like diabetes and rheumatism.",
     "funFact": "VapoRub Scent: When its leaves are crushed, they release a powerful, medicinal odor similar to camphor or Vicks VapoRub, which gives the plant its name.Antioxidant Powerhouse: Research suggests that tea made from Pluchea indica leaves can have stronger antioxidant properties than even green tea (Camellia sinensis). Coastal Guardian: This plant thrives in harsh, salty environments like mangroves and salt marshes, playing a vital role in maintaining the ecological balance of coastal areas.Natural Insect Repellent: Because of its pungent chemical glands, the plant is naturally resistant to deer and is often used as a biological insect repellent.",
     "botanical": "Pluchea indica",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/indiancamphorweed1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/indiancamphorweed2.jpg",
@@ -1625,6 +1720,7 @@
     "uses": "Traditionally, various parts of the plant are used in Ayurvedic and other traditional systems of medicine to treat skin complaints, diarrhea, vertigo, fever, and body aches.  The ripe, dark purple or black berries are edible and have a tart, pleasant taste. They are sometimes used in jams and jellies.",
     "funFact": "The fruit is a favorite snack of the bandicoot, a small marsupial, which gives the plant its common name, Bandicoot Berry.",
     "botanical": "Leea Indica",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bandicootberry1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bandicootberry2.jpg",
@@ -1642,6 +1738,7 @@
     "uses": "When ripe, they are dark red or purple, crunchy, and refreshing, similar to an apple. Used in soups, stews, porridges, and as a filling for Chinese desserts like mooncakes and mochi.",
     "funFact": "Jujube fruit , also known as red dates  is a highly nutritious, versatile fruit cultivated for over 4,000 years, primarily in Asia",
     "botanical": "Ziziphus jujuba",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jujube1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jujube2.jpg",
@@ -1659,6 +1756,7 @@
     "uses": "Digestive Aid: Chewing fresh leaves after meals stimulates saliva and digestive juices. It helps reduce bloating and constipation.Oral Hygiene: Naturally antibacterial, the leaf helps combat oral pathogens that cause cavities, gum disease, and bad breath.Respiratory Relief: It has anti-inflammatory and expectorant properties. Applying a warm poultice to the chest or consuming the leaf juice with honey can help relieve coughs and chest congestion.Wound Healing: Applied topically as a crushed paste, it acts as an antiseptic to promote faster healing of small cuts and skin infections.",
     "funFact": "Green Gold\": Because of its widespread daily consumption and numerous health benefits, it is sometimes referred to as the \"Green Gold\" of India.The Fourth Most Popular Drug: Betel chewing (wrapping the leaf with the areca/betel nut and slaked lime) is considered the fourth most popular psychoactive drug in the world, surpassed only by nicotine, alcohol, and caffeine.",
     "botanical": "Piper betle",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/betelleaf1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/betelleaf2.jpg",
@@ -1676,6 +1774,7 @@
     "uses": "Broom Production: Its long, feathery flower panicles are harvested and dried to create durable \"light dust\" brooms (often called phool jhadu) that are staples in households across South and Southeast Asia.",
     "funFact": "Disney Famous: This grass is planted extensively at Disneyland, particularly around the Jungle Cruise ride, to create an authentic tropical jungle atmosphere.",
     "botanical": "Thysanolaena latifolia",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/asianbroomgrass1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/asianbroomgrass2.jpg",
@@ -1693,6 +1792,7 @@
     "uses": "Traditional Medicine: The plant has a long history in Southeast Asian and Javanese traditional medicine. Leaves, twigs, and sap are often used in poultices to soothe fevers, heal wounds, treat headaches, and address bodily pain.",
     "funFact": "Thorny All the Way: Unlike many other Leea species, L. angulata is fiercely protected by sharp, triangular prickles that cover not just its trunk and main branches, but its ultimate, tender branches as well.Grape Family Ties: It belongs to the Vitaceae family (the grape family). However, unlike its trailing or climbing grapevine cousins, it grows as a strong, upright, multi-stemmed shrub or tree.Critically Endangered in Singapore: If you are based in Punggol or elsewhere in Singapore, it might be very hard to spot. In local botany records, the plant is listed as Critically Endangered in the wild, with only a few pockets of adult individuals documented (such as around the Lower Seletar Reservoir).",
     "botanical": "Leea angulata",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/pricklyleea1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/pricklyleea2.jpg",
@@ -1710,6 +1810,7 @@
     "uses": "The flowers are a specialty ingredient in Thai, Vietnamese, and Filipino cuisine. They are commonly cooked into omelets, stir-fried with oyster sauce, or used in soups.",
     "funFact": "The flowers emit a very strong, pleasant citrus-like fragrance, particularly during the evening. This oil is extracted to create perfumes and in floral, aromatic gardens. That is why its Chinese name is 夜来香",
     "botanical": "Telosma cordata",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cowslipcreeper1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cowslipcreeper2.jpg",
@@ -1727,6 +1828,7 @@
     "uses": "Culinary & Snacks: Eaten roasted or salted, and blended into pastes as the creamy base for Indian curries (like Korma)",
     "funFact": "They Are Not True Nuts: Botanically, the cashew is actually a drupe (a seed that grows on the outside of a false fruit), rather than a traditional nut.A Poison Ivy Relative: The cashew tree is in the Anacardiaceae family, meaning it shares a botanical lineage with pistachios, mangoes, and toxic plants like poison ivy and poison oak",
     "botanical": "Anacardium occidentale",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cashew1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cashew2.jpg",
@@ -1744,6 +1846,7 @@
     "uses": "Fresh Eating: The fruit is typically eaten fresh; it is scooped out and best served chilled.",
     "funFact": "The \"Star\" Pattern: When the fruit is sliced in half horizontally, the core and seeds create a beautiful, distinct star-like pattern.",
     "botanical": "Chrysophyllum cainito",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/yellowstarapple1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/yellowstarapple2.jpg",
@@ -1761,6 +1864,7 @@
     "uses": "Fresh Eating: Sliced raw and eaten fresh, often used as a garnish in salads, fruit platters, and cocktails.",
     "funFact": "Dietary Precaution: People with kidney problems or chronic kidney disease should avoid star fruit National Kidney Foundation. The fruit contains a neurotoxin (carambotoxin) and high levels of oxalates that healthy kidneys easily filter out, but can be dangerous or cause severe hiccups, vomiting, and confusion in individuals with kidney dysfunction.",
     "botanical": "Averrhoa carambola",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starfruit1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starfruit2.jpg",
@@ -1778,6 +1882,7 @@
     "uses": "Culinary: Used to flavor baked goods, salads, and marinades, and to preserve jams. The fresh juice is also a staple for making lemonade and flavoring teas",
     "funFact": "Glowing Spark: When the oils from a lemon peel are squeezed near an open flame, the compounds (specifically limonene) ignite to create a tiny spark, essentially functioning as a natural firework.",
     "botanical": "Citrus limon",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemon1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemon2.jpg",
@@ -1795,6 +1900,7 @@
     "uses": "",
     "funFact": "",
     "botanical": "",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/buahlonglong1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/buahlonglong2.jpg",
@@ -1812,6 +1918,7 @@
     "uses": "Culinary Snack (Emping): The mature seeds are ground into flour and deep-fried to create emping, a popular, slightly bitter Indonesian cracker.",
     "funFact": "An Imposter \"Fruit\": Melinjo does not produce true fruits or flowers. It is a gymnosperm (related to pine trees), meaning its \"fruits\" are actually colorful, fleshy seed cones.",
     "botanical": "Gnetum gnemon",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/melinjo1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/melinjo2.jpg",
@@ -1829,6 +1936,7 @@
     "uses": "Culinary: Highly sour, it is used as a natural souring agent (like tamarind) in Asian curries, fish stews, and sambals. In Southeast Asia and the Philippines, the raw fruit is often dipped in rock salt or made into sweet jams and pickles.Traditional Medicine: The leaves, fruit, and flowers are used in folk medicine to treat coughs, high blood pressure, and skin conditions (like itchy rashes or mumps).",
     "funFact": "Grows from the trunk: Unlike most fruits that hang from branches, belimbing fruits grow in heavy, clustered groups directly on the tree trunk and main branches.High productivity: A single tree can produce an astonishing 45 to 50 kg of fruit in a year.",
     "botanical": "Averrhoa bilimbi ",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/belimbing1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/belimbing2.jpg",
@@ -1846,6 +1954,7 @@
     "uses": "Beverage production: Roasted and ground seeds are brewed into global beverage variants.Caffeine extraction: Isolates are utilized in pharmaceuticals, energy drinks, and supplements.",
     "funFact": "Fruit origins: Coffee beans are actually seeds found inside bright red fruits called \"coffee cherries\".Goat discovery: Legend says 9th-century Ethiopian herders discovered coffee after seeing goats \"dance\" from eating the berries.",
     "botanical": "Coffea arabica",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/coffee1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/coffee2.jpg",
@@ -1863,6 +1972,7 @@
     "uses": "Traditional medicinal plant. Use to speed  up healing  fractured bones, sprains  joint pain. Widely use for reducing joint inflammation (arthritis)",
     "funFact": "Veld grape and dragon fruit  look very similar, often causing confusion among gardeners.",
     "botanical": "Cissus quadrangularis",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape2.jpg",
@@ -1880,6 +1990,7 @@
     "uses": "Culinary: Eaten whole (pod and immature seeds) fresh, steamed, boiled, stir-fried, baked, canned, or frozen.\nGardening / Agriculture: Fix nitrogen in the soil through root symbioses, improving soil health for neighboring plants",
     "funFact": "Botanically a fruit: Because they grow from a flowering plant and contain seeds, green beans are classified as fruits rather than vegetables.  Indigenous peoples in Central and South America have cultivated them for thousands of years",
     "botanical": "Phaseolus vulgaris",
+    "soilDrench": "",
     "images": [
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/greenbean1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/greenbean2.jpg",
