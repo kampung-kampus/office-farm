@@ -253,20 +253,20 @@
   },
   "B03": {
     "plot": "B03",
-    "staff": "KK",
-    "plant": "Hairy gourd (毛瓜)",
-    "datePlanted": "2026-11-30",
-    "estHarvest": "2027-01-14",
-    "nextManure": "2027-01-15",
-    "nextWeeding": "2026-12-23",
-    "uses": "They are shaped like a cucumber and have a delicate and almost bland taste. Commonly used in stir-fries and soups, it can also be filled with a meat stuffing and steamed. ",
-    "funFact": "It actually has hairs. When young, the skin is covered in tiny, fine hairs, similar to a kiwi. These fall off as the melon matures.",
-    "botanical": "Benincasa hispida",
-    "soilDrench": "",
+    "staff": "",
+    "plant": "Empty",
+    "datePlanted": "",
+    "estHarvest": "",
+    "nextManure": "",
+    "nextWeeding": "",
+    "uses": "",
+    "funFact": "",
+    "botanical": "",
+    "soilDrench": "2026-12-08",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hairygourd1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hairygourd2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hairygourd3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B04": {
