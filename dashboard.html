@@ -1,295 +1,372 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Office Farm Dashboard</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farm Dashboard</title>
+
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --green-deep:   #0f1f0f;
-  --green-dark:   #1a2e1a;
-  --green-accent: #4a7c2f;
-  --green-light:  #7ab648;
-  --cream:        #f5f0e8;
+
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+  margin: 0;
 }
 
-html, body {
-  font-family: 'DM Sans', sans-serif;
-  background: var(--green-deep);
-  color: var(--cream);
-  min-height: 100%;
+.header {
+  background: #2c7a3f;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 20px;
 }
 
-/* ── Topbar ── */
-.topbar {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-  height: 56px;
-  background: linear-gradient(90deg, var(--green-deep), var(--green-dark));
-  border-bottom: 1px solid rgba(122,182,72,0.2);
-  display: flex; align-items: center; gap: 16px;
-  padding: 0 20px;
-  box-shadow: 0 2px 20px rgba(0,0,0,0.4);
-}
-.topbar-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.1rem; color: var(--cream); white-space: nowrap;
-}
-.topbar-logo span { color: var(--green-light); }
-.nav-menu {
-  display: flex; gap: 6px; align-items: center;
-  overflow-x: auto; flex: 1; scrollbar-width: none;
-}
-.nav-menu::-webkit-scrollbar { display: none; }
-.nav-pill {
-  padding: 6px 14px; border-radius: 20px; font-size: 0.78rem;
-  font-weight: 500; white-space: nowrap; cursor: pointer;
-  border: 1px solid rgba(122,182,72,0.25);
-  background: rgba(255,255,255,0.04);
-  color: rgba(245,240,232,0.6);
-  transition: all 0.2s; text-decoration: none;
-}
-.nav-pill:hover { background: rgba(122,182,72,0.12); color: var(--cream); }
-.nav-pill.active { background: var(--green-accent); border-color: var(--green-accent); color: #fff; }
-
-/* ── Main layout ── */
-.main { padding-top: 72px; padding-bottom: 32px; }
-
-/* ── Task summary bar ── */
-.task-bar {
-  display: flex; flex-wrap: wrap; gap: 8px;
-  padding: 10px 16px;
-  background: rgba(255,255,255,0.03);
-  border-bottom: 1px solid rgba(122,182,72,0.1);
-  font-size: 0.78rem;
-}
-.task-bar span { opacity: 0.75; }
-
-/* ── Filter bar ── */
-.filter-bar {
-  padding: 10px 16px;
-  display: flex; gap: 10px; align-items: center;
+.controls {
+  padding: 10px;
+  background: white;
+  display: flex;
   flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
 }
-.filter-bar label { font-size: 0.8rem; opacity: 0.6; }
-.filter-bar select {
-  padding: 6px 10px; border-radius: 8px; font-size: 0.82rem;
-  background: rgba(255,255,255,0.08); color: var(--cream);
-  border: 1px solid rgba(122,182,72,0.3); cursor: pointer;
+
+input, select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#downloadBtn {
+  display: block;
+  padding: 8px 16px;
+  background: #2c7a3f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  min-height: 36px;
+}
+
+#downloadBtn:hover {
+  background: #256d35;
 }
 
 /* ── Section headers ── */
-.section-label {
-  font-family: 'Playfair Display', serif;
-  font-size: 1rem; color: var(--green-light);
-  padding: 12px 16px 4px;
+.section-header {
+  background: #2c7a3f;
+  color: white;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: bold;
   letter-spacing: 0.04em;
 }
 
-/* ── Physical grid layout for A / B / C ── */
-.physical-grid {
+/* ── Standard grid for D+ plots ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 15px;
+}
+
+/* ── Standard card (D+ plots) ── */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.alert {
+  border-left: 6px solid red;
+}
+
+.plot {
+  font-weight: bold;
+  font-size: 18px;
+  color: #2c7a3f;
+}
+
+.empty-card {
+  background: #7f8c8d;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 15px;
+  color: white;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.growing { background: #2ecc71; }
+.soon    { background: #f39c12; }
+.ready   { background: #e74c3c; }
+.weeding { background: #9b59b6; }
+.empty   { background: #95a5a6; }
+.drench  { background: #1abc9c; }
+
+.small {
+  font-size: 13px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.task-summary {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: 10px;
+  font-weight: bold;
+  flex-wrap: wrap;
+}
+
+.task-summary span {
+  background: #eee;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.emoji {
+  font-size: 2em;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   PHYSICAL LAYOUT GRID  (Sections A, B, C)
+   2 columns; cards placed by JS at explicit grid-row/grid-column
+   so the numbering goes bottom-to-top within each column,
+   matching the farm map image exactly:
+     Left col : lowest number at bottom, highest at top
+     Right col : continues from where left col ended, same dir
+   grid-template-rows is set inline by JS to match row count.
+══════════════════════════════════════════════════════════════ */
+.grid-physical {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 4px;
-  padding: 4px 8px 12px;
+  gap: 5px;
+  padding: 8px;
 }
 
-/* Section A: 6 rows */
-.physical-grid.grid-a { grid-template-rows: repeat(6, auto); }
-/* Section B: 8 rows */
-.physical-grid.grid-b { grid-template-rows: repeat(8, auto); }
-/* Section C: 7 rows */
-.physical-grid.grid-c { grid-template-rows: repeat(7, auto); }
-
-/* ── Compact card (A/B/C sections) ── */
+/* ── Compact card used inside .grid-physical ── */
 .card-compact {
-  border-radius: 8px;
-  border-top: 3px solid #555;
-  background: rgba(255,255,255,0.06);
-  padding: 6px 8px 5px;
-  display: flex; flex-direction: column; gap: 2px;
-  min-height: 64px;
+  background: white;
+  border-radius: 7px;
+  padding: 5px 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  cursor: pointer;
+  transition: 0.15s;
+  border-top: 4px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
-.card-compact .plot-num {
-  font-size: 0.65rem; font-weight: 700;
-  color: rgba(245,240,232,0.45);
-  letter-spacing: 0.06em;
+
+.card-compact:hover {
+  transform: scale(1.03);
 }
-.card-compact .plant-name {
-  font-size: 0.72rem; font-weight: 500;
-  color: var(--cream);
-  line-height: 1.25;
+
+.card-compact.alert {
+  border-left: 4px solid red;
+}
+
+/* Status top-border colours for compact cards */
+.card-compact.st-ready   { border-top-color: #e74c3c; }
+.card-compact.st-soon    { border-top-color: #f39c12; }
+.card-compact.st-weeding { border-top-color: #9b59b6; }
+.card-compact.st-growing { border-top-color: #2ecc71; }
+.card-compact.st-empty   { border-top-color: #95a5a6; background: #f4f4f4; }
+.card-compact.st-drench  { border-top-color: #1abc9c; }
+
+.compact-plot {
+  font-weight: bold;
+  font-size: 13px;
+  color: #2c7a3f;
+  line-height: 1.2;
+}
+
+.compact-plant {
+  font-size: 10px;
+  color: #555;
+  margin-top: 2px;
   overflow: hidden;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
-}
-/* ── NEW: planting date line ── */
-.card-compact .plant-date {
-  font-size: 0.62rem;
-  color: rgba(245,240,232,0.45);
-  letter-spacing: 0.02em;
-}
-.card-compact .status-badge {
-  font-size: 0.6rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.05em;
-  padding: 2px 5px; border-radius: 4px;
-  display: inline-block; margin-top: 2px;
-  align-self: flex-start;
+  line-height: 1.3;
 }
 
-/* ── Status colours — compact cards ── */
-.card-compact.st-ready   { border-top-color: #e74c3c; }
-.card-compact.st-soon    { border-top-color: #f39c12; }
-.card-compact.st-weeding { border-top-color: #9b59b6; }
-.card-compact.st-growing { border-top-color: #27ae60; }
-.card-compact.st-empty   { border-top-color: #555;    }
-.card-compact.st-drench  { border-top-color: #1abc9c; }
-
-.badge-ready   { background: rgba(231,76,60,0.25);   color: #e74c3c; }
-.badge-soon    { background: rgba(243,156,18,0.25);  color: #f39c12; }
-.badge-weeding { background: rgba(155,89,182,0.25);  color: #9b59b6; }
-.badge-growing { background: rgba(39,174,96,0.25);   color: #27ae60; }
-.badge-empty   { background: rgba(255,255,255,0.08); color: rgba(245,240,232,0.4); }
-.badge-drench  { background: rgba(26,188,156,0.25);  color: #1abc9c; }
-
-/* ── D-section cards (full size) ── */
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-  gap: 10px;
-  padding: 8px 12px 16px;
+/* ── NEW: planting date line on compact cards (A/B/C only) ── */
+.compact-date {
+  font-size: 9px;
+  color: #999;
+  margin-top: 2px;
+  line-height: 1.3;
 }
-.card {
+
+.compact-status {
+  font-size: 9px;
+  font-weight: bold;
+  margin-top: 4px;
+  padding: 2px 5px;
   border-radius: 10px;
-  border-top: 3px solid #555;
-  background: rgba(255,255,255,0.06);
-  padding: 10px 12px 8px;
-  cursor: pointer;
-  transition: transform 0.15s, background 0.15s;
+  color: white;
+  display: inline-block;
+  line-height: 1.4;
 }
-.card:hover { transform: translateY(-2px); background: rgba(255,255,255,0.09); }
-.card .plot-id   { font-size: 0.7rem; opacity: 0.45; font-weight: 700; letter-spacing: 0.06em; }
-.card .plant     { font-size: 0.88rem; font-weight: 600; margin: 4px 0 2px; color: var(--cream); }
-/* ── NEW: planting date in full card ── */
-.card .status    { font-size: 0.72rem; font-weight: 600; padding: 3px 8px;
-                   border-radius: 20px; display: inline-block; }
 
-.card.st-ready   { border-top-color: #e74c3c; }
-.card.st-soon    { border-top-color: #f39c12; }
-.card.st-weeding { border-top-color: #9b59b6; }
-.card.st-growing { border-top-color: #27ae60; }
-.card.st-empty   { border-top-color: #555;    }
-.card.st-drench  { border-top-color: #1abc9c; }
+/* ── Phone overrides ── */
+@media only screen and (max-width: 600px) {
+  .controls {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    overflow: visible !important;
+  }
 
-.ready   { background: rgba(231,76,60,0.2);   color: #e74c3c; }
-.soon    { background: rgba(243,156,18,0.2);  color: #f39c12; }
-.weeding { background: rgba(155,89,182,0.2);  color: #9b59b6; }
-.growing { background: rgba(39,174,96,0.2);   color: #27ae60; }
-.empty   { background: rgba(255,255,255,0.07);color: rgba(245,240,232,0.4); }
-.drench  { background: rgba(26,188,156,0.2);  color: #1abc9c; }
+  .controls input,
+  .controls select,
+  .controls button {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    min-height: 36px !important;
+  }
 
-/* ── Modal ── */
-.modal-overlay {
-  display: none; position: fixed; inset: 0; z-index: 2000;
-  background: rgba(0,0,0,0.75); align-items: center; justify-content: center;
-}
-.modal-overlay.open { display: flex; }
-.modal {
-  background: #1a2e1a; border-radius: 16px; width: 92%; max-width: 420px;
-  max-height: 85vh; overflow-y: auto;
-  padding: 20px; position: relative;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
-}
-.modal-close {
-  position: absolute; top: 12px; right: 14px;
-  background: none; border: none; color: var(--cream);
-  font-size: 1.3rem; cursor: pointer; opacity: 0.6;
-}
-.modal-close:hover { opacity: 1; }
-.modal h2 { font-family:'Playfair Display',serif; font-size:1.2rem; margin-bottom:14px; color: var(--green-light); }
-.modal-row { display: flex; justify-content: space-between; padding: 7px 0;
-             border-bottom: 1px solid rgba(255,255,255,0.07); font-size: 0.84rem; }
-.modal-row:last-child { border-bottom: none; }
-.modal-row .label { opacity: 0.55; }
-.modal-row .val   { font-weight: 500; text-align: right; max-width: 60%; }
-.modal-images { display: flex; gap: 8px; margin-top: 12px; }
-.modal-images img { width: 32%; border-radius: 8px; object-fit: cover; aspect-ratio: 1; }
+  .task-summary {
+    flex-wrap: wrap;
+    margin-left: 0;
+    width: 100%;
+  }
 
-@media (max-width: 700px) {
-  .nav-pill { font-size: 0.7rem; padding: 5px 10px; }
-  .cards-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  /* Standard grid stays 2 columns for D+ on phone */
+  .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+    padding: 8px !important;
+  }
+
+  .card {
+    padding: 8px !important;
+  }
+
+  .plot {
+    font-size: 13px !important;
+  }
+
+  .card img {
+    display: none !important;
+  }
+
+  .small {
+    font-size: 11px !important;
+  }
+
+  .status {
+    font-size: 10px !important;
+    padding: 3px 6px !important;
+  }
+
+  .emoji {
+    font-size: 1em !important;
+  }
+
+  /* Physical layout grids always stay 2 columns on phone */
+  .grid-physical { grid-template-columns: 1fr 1fr !important; }
 }
+
 </style>
 </head>
+
 <body>
 
-<!-- Topbar -->
-<div class="topbar">
-  <div class="topbar-logo">GUI<span>Farm</span></div>
-  <nav class="nav-menu">
-    <a href="dashboard.html"  class="nav-pill active">🏠 Dashboard</a>
-    <a href="farm-map.html"   class="nav-pill">🗺️ Map</a>
-    <a href="noticeboard.html" class="nav-pill">📋 Notice Board</a>
-    <a href="harvesting.html" class="nav-pill">🌾 Harvesting Data</a>
-  </nav>
-</div>
+<div class="header">🌿 GUI Farm Management System and Plot-by-Plot Veggie Guide</div>
 
-<!-- Main -->
-<div class="main">
+<div class="controls">
 
-  <!-- Task summary bar -->
-  <div class="task-bar">
-    <span id="taskReady">🔴 0 Harvest Ready</span>
-    <span id="taskSoon">🟡 0 Manure Today</span>
+  <input type="text" id="search" placeholder="Search plot or plant...">
+
+  <a href="farm-map.html" style="display:inline-block; padding:8px 16px; background:#2c7a3f; color:white; border-radius:5px; text-decoration:none; font-size:14px; min-height:36px; line-height:20px;">🗺️ Map of the Farm</a>
+
+  <a href="noticeboard.html" style="display:inline-block; padding:8px 16px; background:#2c7a3f; color:white; border-radius:5px; text-decoration:none; font-size:14px;">📋 Notice Board</a>
+
+  <!-- Next week's harvest button -->
+  <button onclick="showNextWeekHarvest()"
+    style="padding:8px 16px; background:#e67e22; color:white;
+    border:none; border-radius:5px; cursor:pointer;
+    font-size:14px; min-height:36px;">
+    📅 Next Week's Harvest
+  </button>
+
+  <a href="#" onclick="openHarvesting()"
+     style="display:inline-block; padding:8px 16px;
+     background:#2c7a3f; color:white;
+     border-radius:5px; text-decoration:none;
+     font-size:14px;">
+     🌾 Harvesting Data
+  </a>
+
+  <button id="downloadBtn" onclick="downloadCSVFromSheet()">
+    📥 Download Full History
+  </button>
+
+  <select id="filter">
+    <option value="all">All</option>
+    <option value="ready">Harvest Ready</option>
+    <option value="soon">Manuring Soon</option>
+    <option value="weeding">Weeding Needed</option>
+    <option value="drench">Soil Drench Ready</option>
+    <!--<option value="empty">Empty</option>-->
+  </select>
+
+  <select id="sort">
+    <option value="none">Sort: Default</option>
+    <option value="urgent">Sort: Urgency</option>
+  </select>
+
+  <div class="task-summary">
+    <span id="taskHarvest">🔴 0 Harvest Ready</span>
+    <span id="taskManure">🟡 0 Manure Today</span>
     <span id="taskWeeding">🟣 0 Weeding Needed</span>
     <span id="taskDrench">🟢 0 Soil Drench Ready</span>
   </div>
 
-  <!-- Filter bar -->
-  <div class="filter-bar">
-    <label for="filterSel">Show:</label>
-    <select id="filterSel" onchange="applyFilter()">
-      <option value="all">All</option>
-      <option value="ready">Harvest Ready</option>
-      <option value="soon">Manuring Soon</option>
-      <option value="weeding">Weeding Needed</option>
-      <option value="empty">Empty</option>
-      <option value="drench">Soil Drench Ready</option>
-    </select>
-  </div>
-
-  <!-- Sections rendered by JS -->
-  <div id="dashboard"></div>
-
 </div>
 
-<!-- Modal -->
-<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
-  <div class="modal">
-    <button class="modal-close" onclick="closeModalBtn()">✕</button>
-    <h2 id="modalTitle">Plot Detail</h2>
-    <div id="modalBody"></div>
-    <div class="modal-images" id="modalImages"></div>
-  </div>
-</div>
+<!-- Sections are built by JavaScript -->
+<div id="sections"></div>
 
 <script>
-const DATA_URL = "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/data/farm.json";
 
-let allData = {};
+const DATA_URL = "https://kampung-kampus.github.io/office-farm/data/farm.json?v=" + new Date().getTime();
 
-// ── Format date from yyyy-MM-dd to "2 Dec 2026" ──
-function fmtDate(str) {
-  if (!str || str.trim() === "") return "";
-  const d = new Date(str + "T00:00:00");
-  if (isNaN(d)) return str;
-  return d.getDate() + " " + ["Jan","Feb","Mar","Apr","May","Jun",
-         "Jul","Aug","Sep","Oct","Nov","Dec"][d.getMonth()] + " " + d.getFullYear();
-}
+let farmData = {};
 
-// ── Status logic ──
+
+/* ─────────────────────────────────────────────
+   getStatus()
+   FIX 1 : .includes("empty") catches "Empty (空)"
+   FIX 2 : isNaN() guards prevent NaN arithmetic
+           on plots that have no dates yet
+   NEW   : Soil Drench Ready — shown when plot is
+           empty AND soilDrench date is today or past
+───────────────────────────────────────────── */
 function getStatus(data) {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
@@ -301,205 +378,446 @@ function getStatus(data) {
     if (data.soilDrench && data.soilDrench.trim() !== "") {
       const drench = new Date(data.soilDrench + "T00:00:00");
       if (!isNaN(drench) && drench <= today) {
-        return { text: "Soil Drench Ready", cls: "drench", priority: 1 };
+        return { text: "Soil Drench Ready", class: "drench", priority: 1 };
       }
     }
-    return { text: "Empty Plot", cls: "empty", priority: 0 };
+    return { text: "Empty Plot", class: "empty", priority: 0 };
   }
 
-  const harvest = new Date((data.estHarvest  || "") + "T00:00:00");
-  const manure  = new Date((data.nextManure  || "") + "T00:00:00");
-  const weeding = new Date((data.nextWeeding || "") + "T00:00:00");
+  const harvest = new Date(data.estHarvest  + "T00:00:00");
+  const manure  = new Date(data.nextManure  + "T00:00:00");
+  const weeding = new Date(data.nextWeeding + "T00:00:00");
 
-  const hDiff = isNaN(harvest) ? 999 : Math.floor((harvest - today) / 86400000);
-  const mDiff = isNaN(manure)  ? 999 : Math.floor((manure  - today) / 86400000);
-  const wDiff = isNaN(weeding) ? 999 : Math.floor((weeding - today) / 86400000);
+  const harvestDiff = isNaN(harvest) ? 999 : Math.floor((harvest - today) / (1000 * 60 * 60 * 24));
+  const manureDiff  = isNaN(manure)  ? 999 : Math.floor((manure  - today) / (1000 * 60 * 60 * 24));
+  const weedDiff    = isNaN(weeding) ? 999 : Math.floor((weeding - today) / (1000 * 60 * 60 * 24));
 
-  if (hDiff <= 0)  return { text: "Harvest Ready",      cls: "ready",   priority: 5 };
-  if (mDiff <= 0)  return { text: "Ready for Manuring", cls: "soon",    priority: 4 };
-  if (mDiff <= 3)  return { text: "Manuring Soon",      cls: "soon",    priority: 3 };
-  if (wDiff <= 0)  return { text: "Weeding Needed",     cls: "weeding", priority: 2 };
+  if (harvestDiff <= 0)  return { text: "Harvest Ready",      class: "ready",   priority: 1 };
+  if (manureDiff  <= 0)  return { text: "Ready for Manuring", class: "soon",    priority: 2 };
+  if (manureDiff  <= 3)  return { text: "Manuring Soon",      class: "soon",    priority: 3 };
+  if (weedDiff    <= 0)  return { text: "Weeding Needed",     class: "weeding", priority: 4 };
 
-  return { text: "No Action Needed", cls: "growing", priority: 1 };
+  return { text: "No Action Needed", class: "growing", priority: 5 };
 }
 
-// ── Render compact card (A/B/C) with planting date ──
-function compactCard(d) {
-  const st = getStatus(d);
-  const dateStr = fmtDate(d.datePlanted);
-  return `<div class="card-compact st-${st.cls}"
-               onclick='showModal(${JSON.stringify(d)})'>
-    <div class="plot-num">${d.plot}</div>
-    <div class="plant-name">${d.plant || "—"}</div>
-    ${dateStr ? `<div class="plant-date">${dateStr}</div>` : ""}
-    <span class="status-badge badge-${st.cls}">${st.text}</span>
-  </div>`;
+
+/* Returns "A", "B", "C", "D", or "other" */
+function plotPrefix(plotId) {
+  const m = plotId.match(/^([A-Z])/i);
+  if (!m) return "other";
+  const p = m[1].toUpperCase();
+  if (p === "A" || p === "B" || p === "C" || p === "D") return p;
+  return "other";
 }
 
-// ── Render full card (D section) — no planting date ──
-function fullCard(d) {
-  const st = getStatus(d);
-  return `<div class="card st-${st.cls}" onclick='showModal(${JSON.stringify(d)})'>
-    <div class="plot-id">${d.plot}</div>
-    <div class="plant">${d.plant || "—"}</div>
-    <span class="status ${st.cls}">${st.text}</span>
-  </div>`;
+/* Returns the numeric part of a plot ID  e.g. "A7" → 7 */
+function plotNumber(plotId) {
+  const m = plotId.match(/(\d+)/);
+  return m ? parseInt(m[1], 10) : 0;
 }
 
-// ── Build physical grid for A/B/C sections ──
-// splitAt   = last plot number in LEFT column  (A→6, B→8, C→7)
-// rowsInCol = rows per column                  (A→6, B→8, C→7)
-// Layout: plot 1 at BOTTOM-left, highest number at TOP-right
+/* Format yyyy-MM-dd to "2 Dec 2026" */
+function fmtDate(str) {
+  if (!str || str.trim() === "") return "";
+  const d = new Date(str + "T00:00:00");
+  if (isNaN(d)) return "";
+  const months = ["Jan","Feb","Mar","Apr","May","Jun",
+                  "Jul","Aug","Sep","Oct","Nov","Dec"];
+  return d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+}
+
+
+/* Compact card — used for Sections A, B, C
+   Shows: plot number / plant name / planting date (NEW) / status badge */
+function makeCompactCard(item, status) {
+  const card = document.createElement("div");
+  card.className = "card-compact st-" + status.class;
+  if (status.priority >= 1 && status.priority <= 2) card.classList.add("alert");
+  card.onclick = () => { window.location.href = "index.html?plot=" + item.plot; };
+
+  const plantDisplay = item.plant || "—";
+  const dateDisplay  = fmtDate(item.datePlanted);
+
+  card.innerHTML = `
+    <div class="compact-plot">${item.plot}</div>
+    <div class="compact-plant">${plantDisplay}</div>
+    ${dateDisplay ? `<div class="compact-date">📅 ${dateDisplay}</div>` : ""}
+    <div class="compact-status ${status.class}">${status.text}</div>
+  `;
+  return card;
+}
+
+
+/* Full card — used for D+ plots (unchanged from original) */
+function makeStandardCard(item, status) {
+  const card = document.createElement("div");
+  card.className = "card";
+  if (status.priority <= 2) card.classList.add("alert");
+  card.onclick = () => { window.location.href = "index.html?plot=" + item.plot; };
+  card.innerHTML = `
+    <div class="plot">${item.plot}</div>
+    <div>${item.plant}</div>
+    <div class="status ${status.class}">${status.text}</div>
+    <div class="small"><span class="emoji">👨‍🌾</span> ${item.staff}</div>
+    <div class="small"><span class="emoji">📅</span>${item.datePlanted}</div>
+    <div class="small"><span class="emoji">🌾</span>${item.estHarvest}</div>
+    <img src="${item.images[0]}" onerror="this.style.display='none'">
+    <div style="text-align:center; font-size:11px; color:#aaa; margin-top:6px;">👆 Tap for details</div>
+  `;
+  return card;
+}
+
+
+/* ─────────────────────────────────────────────────────────────────
+   renderPhysicalGroup()
+   Renders one section (A, B or C) with the exact physical layout:
+   2 columns, bottom-to-top plot numbering in each column.
+
+   Farm map layout:
+     Section A : 12 plots — left A1(bottom)→A6(top),  right A7(bottom)→A12(top)
+     Section B : 16 plots — left B1(bottom)→B8(top),  right B9(bottom)→B16(top)
+     Section C : 14 plots — left C1(bottom)→C7(top),  right C8(bottom)→C14(top)
+
+   CSS grid: row 1 = top of screen, row N = bottom of screen.
+   We invert: cssRow = rowsInCol − rowFromBottom + 1
+   so that plot 1 lands at the bottom and highest number at top.
+
+   splitAt    = last plot number in the left column  (6, 8 or 7)
+   rowsInCol  = number of rows in each column        (6, 8 or 7)
+───────────────────────────────────────────────────────────────── */
 function renderPhysicalGroup(container, groupItems, label, splitAt, rowsInCol) {
-  const filter = document.getElementById("filterSel").value;
+  if (groupItems.length === 0) return;
 
-  // Index items by plot number
-  const byNum = {};
-  groupItems.forEach(d => {
-    const m = d.plot.match(/\d+$/);
-    if (m) byNum[parseInt(m[0])] = d;
-  });
+  const header = document.createElement("div");
+  header.className = "section-header";
+  header.textContent = label;
+  container.appendChild(header);
 
-  // Determine total plots (left col: 1..splitAt, right col: splitAt+1..end)
-  const maxNum = Math.max(...Object.keys(byNum).map(Number));
+  const grid = document.createElement("div");
+  grid.className = "grid-physical";
+  grid.style.gridTemplateRows = `repeat(${rowsInCol}, 1fr)`;
 
-  // Build grid HTML
-  let gridHTML = "";
-  for (let num = 1; num <= maxNum; num++) {
-    const d = byNum[num];
-    if (!d) continue;
+  groupItems.forEach(item => {
+    const status = getStatus(item);
+    const card   = makeCompactCard(item, status);
 
-    const st = getStatus(d);
-    if (filter !== "all" && st.cls !== filter) continue;
+    const num = plotNumber(item.plot);
+    let col, rowFromBottom;
 
-    // Determine column (1 = left, 2 = right)
-    const col = num <= splitAt ? 1 : 2;
-    // Row from bottom (1 = bottom of that column)
-    const rowFromBottom = col === 1 ? num : num - splitAt;
-    // CSS grid row: row 1 = top, so invert
+    if (num <= splitAt) {
+      col           = 1;
+      rowFromBottom = num;
+    } else {
+      col           = 2;
+      rowFromBottom = num - splitAt;
+    }
+
     const cssRow = rowsInCol - rowFromBottom + 1;
 
-    gridHTML += `<div style="grid-column:${col};grid-row:${cssRow}">
-      ${compactCard(d)}
-    </div>`;
-  }
+    card.style.gridColumn = String(col);
+    card.style.gridRow    = String(cssRow);
 
-  if (!gridHTML) return; // nothing passes filter — skip section
-
-  const gridClass = label.toLowerCase() === "section a" ? "grid-a"
-                  : label.toLowerCase() === "section b" ? "grid-b"
-                  : "grid-c";
-
-  container.insertAdjacentHTML("beforeend", `
-    <div class="section-label">${label}</div>
-    <div class="physical-grid ${gridClass}">${gridHTML}</div>
-  `);
-}
-
-// ── Render D section (and any other sections) ──
-function renderGroup(container, items, label) {
-  const filter = document.getElementById("filterSel").value;
-  const cards = items
-    .filter(d => filter === "all" || getStatus(d).cls === filter)
-    .map(fullCard)
-    .join("");
-  if (!cards) return;
-  container.insertAdjacentHTML("beforeend", `
-    <div class="section-label">${label}</div>
-    <div class="cards-grid">${cards}</div>
-  `);
-}
-
-// ── Main render ──
-function render() {
-  const dash = document.getElementById("dashboard");
-  dash.innerHTML = "";
-
-  const plots = Object.values(allData);
-
-  // Split by section
-  const secA = plots.filter(d => /^A/i.test(d.plot)).sort((a,b) => plotNum(a) - plotNum(b));
-  const secB = plots.filter(d => /^B/i.test(d.plot)).sort((a,b) => plotNum(a) - plotNum(b));
-  const secC = plots.filter(d => /^C/i.test(d.plot)).sort((a,b) => plotNum(a) - plotNum(b));
-  const secD = plots.filter(d => /^D/i.test(d.plot)).sort((a,b) => plotNum(a) - plotNum(b));
-  const other = plots.filter(d => !/^[ABCD]/i.test(d.plot));
-
-  renderPhysicalGroup(dash, secA, "Section A (A1 – A12)", 6,  6);
-  renderPhysicalGroup(dash, secB, "Section B (B1 – B16)", 8,  8);
-  renderPhysicalGroup(dash, secC, "Section C (C1 – C14)", 7,  7);
-  renderGroup(dash, secD, "Section D");
-  if (other.length) renderGroup(dash, other, "Other Plots");
-
-  // Update task summary bar
-  let nReady = 0, nSoon = 0, nWeed = 0, nDrench = 0;
-  plots.forEach(d => {
-    const s = getStatus(d);
-    if (s.cls === "ready")   nReady++;
-    if (s.cls === "soon")    nSoon++;
-    if (s.cls === "weeding") nWeed++;
-    if (s.cls === "drench")  nDrench++;
+    grid.appendChild(card);
   });
-  document.getElementById("taskReady").textContent   = `🔴 ${nReady} Harvest Ready`;
-  document.getElementById("taskSoon").textContent    = `🟡 ${nSoon} Manure Today`;
-  document.getElementById("taskWeeding").textContent = `🟣 ${nWeed} Weeding Needed`;
-  document.getElementById("taskDrench").textContent  = `🟢 ${nDrench} Soil Drench Ready`;
+
+  container.appendChild(grid);
 }
 
-function plotNum(d) {
-  const m = d.plot.match(/\d+$/);
-  return m ? parseInt(m[0]) : 0;
+
+function updateTaskSummary(items) {
+  let harvest = 0, manure = 0, weeding = 0, drench = 0;
+  items.forEach(item => {
+    const s = getStatus(item);
+    if (s.class === "ready")   harvest++;
+    if (s.class === "soon")    manure++;
+    if (s.class === "weeding") weeding++;
+    if (s.class === "drench")  drench++;
+  });
+  document.getElementById("taskHarvest").innerText = "🔴 " + harvest + " Harvest Ready";
+  document.getElementById("taskManure").innerText  = "🟡 " + manure  + " Manure Today";
+  document.getElementById("taskWeeding").innerText = "🟣 " + weeding + " Weeding Needed";
+  document.getElementById("taskDrench").innerText  = "🟢 " + drench  + " Soil Drench Ready";
 }
 
-function applyFilter() { render(); }
 
-// ── Modal ──
-function showModal(d) {
-  document.getElementById("modalTitle").textContent = "Plot " + d.plot;
-  const st = getStatus(d);
-  const rows = [
-    ["Plant",         d.plant       || "—"],
-    ["Date Planted",  fmtDate(d.datePlanted) || "—"],
-    ["Est. Harvest",  fmtDate(d.estHarvest)  || "—"],
-    ["Next Manure",   fmtDate(d.nextManure)  || "—"],
-    ["Next Weeding",  fmtDate(d.nextWeeding) || "—"],
-    ["Soil Drench",   fmtDate(d.soilDrench)  || "—"],
-    ["Staff",         d.staff       || "—"],
-    ["Uses",          d.uses        || "—"],
-    ["Fun Fact",      d.funFact     || "—"],
-    ["Botanical",     d.botanical   || "—"],
-    ["Status",        `<span class="status ${st.cls}">${st.text}</span>`],
-  ];
-  document.getElementById("modalBody").innerHTML =
-    rows.map(r => `<div class="modal-row"><span class="label">${r[0]}</span><span class="val">${r[1]}</span></div>`).join("");
+function render() {
+  const container = document.getElementById("sections");
+  container.innerHTML = "";
 
-  const imgs = (d.images || []).map(src =>
-    `<img src="${src}" onerror="this.style.display='none'" alt="">`).join("");
-  document.getElementById("modalImages").innerHTML = imgs;
+  let items = Object.keys(farmData).map(k => ({ plot: k, ...farmData[k] }));
 
-  document.getElementById("modalOverlay").classList.add("open");
-}
+  const search = document.getElementById("search").value.toLowerCase();
+  const filter = document.getElementById("filter").value;
+  const sort   = document.getElementById("sort").value;
 
-function closeModal(e) {
-  if (e.target === document.getElementById("modalOverlay")) closeModalBtn();
-}
-function closeModalBtn() {
-  document.getElementById("modalOverlay").classList.remove("open");
-}
+  items = items.filter(item => {
+    const status = getStatus(item);
+    if (search &&
+        !item.plot.toLowerCase().includes(search) &&
+        !(item.plant || "").toLowerCase().includes(search)) return false;
+    if (filter !== "all" && status.class !== filter) return false;
+    return true;
+  });
 
-// ── Load data ──
-async function loadDashboard() {
-  try {
-    const res  = await fetch(DATA_URL + "?t=" + Date.now());
-    allData    = await res.json();
-    render();
-  } catch(e) {
-    document.getElementById("dashboard").innerHTML =
-      `<p style="padding:20px;opacity:0.5">Failed to load farm data. Check your internet connection.</p>`;
+  updateTaskSummary(items);
+
+  if (sort === "urgent") {
+    items.sort((a, b) => getStatus(a).priority - getStatus(b).priority);
+  }
+
+  // Split into groups by plot prefix
+  const groups = { A: [], B: [], C: [], D: [], other: [] };
+  items.forEach(item => {
+    const p = plotPrefix(item.plot);
+    groups[p].push(item);
+  });
+
+  // ── Section A: 12 plots, 6 rows ──
+  renderPhysicalGroup(container, groups.A,
+    "Section A  (A1 – A12)", 6, 6);
+
+  // ── Section B: 16 plots, 8 rows ──
+  renderPhysicalGroup(container, groups.B,
+    "Section B  (B1 – B16)", 8, 8);
+
+  // ── Section C: 14 plots, 7 rows ──
+  renderPhysicalGroup(container, groups.C,
+    "Section C  (C1 – C14)", 7, 7);
+
+  // ── Section D: standard full cards ──
+  if (groups.D.length > 0) {
+    const header = document.createElement("div");
+    header.className = "section-header";
+    header.textContent = "Section D";
+    container.appendChild(header);
+
+    const grid = document.createElement("div");
+    grid.className = "grid";
+    groups.D.forEach(item => {
+      const status = getStatus(item);
+      grid.appendChild(makeStandardCard(item, status));
+    });
+    container.appendChild(grid);
+  }
+
+  // ── Other plots: standard full cards ──
+  if (groups.other.length > 0) {
+    const header = document.createElement("div");
+    header.className = "section-header";
+    header.textContent = "Other Plots";
+    container.appendChild(header);
+
+    const grid = document.createElement("div");
+    grid.className = "grid";
+    groups.other.forEach(item => {
+      const status = getStatus(item);
+      grid.appendChild(makeStandardCard(item, status));
+    });
+    container.appendChild(grid);
   }
 }
 
-loadDashboard();
+
+// Next week harvest //
+function showNextWeekHarvest() {
+
+  const today    = new Date();
+  const todayDay = today.getDay();
+
+  const daysToNextMonday = todayDay === 0 ? 1 : 8 - todayDay;
+
+  const nextMonday = new Date(today);
+  nextMonday.setDate(today.getDate() + daysToNextMonday);
+  nextMonday.setHours(0, 0, 0, 0);
+
+  const nextSunday = new Date(nextMonday);
+  nextSunday.setDate(nextMonday.getDate() + 6);
+  nextSunday.setHours(23, 59, 59, 999);
+
+  const opts = { day: 'numeric', month: 'short', year: 'numeric' };
+  const mondayStr = nextMonday.toLocaleDateString('en-SG', opts);
+  const sundayStr = nextSunday.toLocaleDateString('en-SG', opts);
+
+  document.getElementById('harvestWeekLabel').innerHTML =
+    '🗓️ Showing harvests due: <strong>' + mondayStr + ' — ' + sundayStr + '</strong>';
+
+  const results = [];
+
+  Object.values(farmData).forEach(item => {
+    if (!item.estHarvest) return;
+    if (!item.plant || item.plant.toLowerCase().includes('empty')) return;
+
+    const harvestDate = new Date(item.estHarvest + 'T00:00:00');
+
+    if (harvestDate >= nextMonday && harvestDate <= nextSunday) {
+      results.push(item);
+    }
+  });
+
+  results.sort((a, b) => new Date(a.estHarvest) - new Date(b.estHarvest));
+
+  const container = document.getElementById('harvestModalContent');
+
+  if (results.length === 0) {
+    container.innerHTML = `
+      <div style="text-align:center; padding:32px; color:#aaa;">
+        <div style="font-size:3rem; margin-bottom:12px;">🌱</div>
+        <p style="font-size:14px;">No crops due for harvest next week.</p>
+      </div>`;
+  } else {
+    container.innerHTML = results.map(item => {
+      const harvestDate = new Date(item.estHarvest + 'T00:00:00');
+      const dayName = harvestDate.toLocaleDateString('en-SG', { weekday: 'long' });
+      const dateStr = harvestDate.toLocaleDateString('en-SG', {
+        day: 'numeric', month: 'short', year: 'numeric'
+      });
+
+      return `
+        <div style="border:1px solid #e0e0e0; border-radius:10px;
+          padding:14px 16px; margin-bottom:10px;
+          border-left:5px solid #2c7a3f;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <div style="font-weight:bold; font-size:16px; color:#2c7a3f;">
+                ${item.plot}
+              </div>
+              <div style="font-size:14px; margin-top:2px;">🌿 ${item.plant}</div>
+              <div style="font-size:12px; color:#888; margin-top:4px;">
+                👨‍🌾 ${item.staff}
+              </div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:13px; font-weight:bold; color:#e67e22;">
+                ${dayName}
+              </div>
+              <div style="font-size:12px; color:#888; margin-top:2px;">
+                📅 ${dateStr}
+              </div>
+            </div>
+          </div>
+        </div>`;
+    }).join('');
+
+    container.innerHTML =
+      `<div style="text-align:center; background:#eafaf1; border-radius:8px;
+        padding:10px; margin-bottom:14px; font-size:14px; color:#2c7a3f;">
+        🌾 <strong>${results.length}</strong> crop${results.length > 1 ? 's' : ''} ready for harvest next week
+      </div>` + container.innerHTML;
+  }
+
+  document.getElementById('harvestModal').style.display = 'flex';
+}
+
+function closeHarvestModal() {
+  document.getElementById('harvestModal').style.display = 'none';
+}
+
+
+function openHarvesting() {
+  const entered = prompt("Enter password to access Harvesting Data:");
+
+  if (entered === "g") {
+    window.location.href = "harvesting.html";
+  } else if (entered !== null) {
+    alert("Incorrect password.");
+  }
+}
+
+
+function downloadCSVFromSheet() {
+  document.getElementById('pwModal').style.display = 'flex';
+  document.getElementById('pwInput').value = '';
+  document.getElementById('pwError').style.display = 'none';
+  setTimeout(() => document.getElementById('pwInput').focus(), 100);
+}
+
+function confirmDownload() {
+  const entered = document.getElementById('pwInput').value;
+  const correct = 'g';
+  if (entered === correct) {
+    document.getElementById('pwModal').style.display = 'none';
+    const url = "https://script.google.com/macros/s/AKfycbzAjwlVpIiVdYrQeg261RXfe6p-enuInmlu3Wjo4B9uQEGIXgrIA0pAoFkCswRVBMdGoQ/exec?type=csv&v=" + new Date().getTime();
+    window.open(url, "_blank");
+  } else {
+    document.getElementById('pwError').style.display = 'block';
+    document.getElementById('pwInput').value = '';
+    document.getElementById('pwInput').focus();
+  }
+}
+
+function cancelDownload() {
+  document.getElementById('pwModal').style.display = 'none';
+}
+
+
+async function load() {
+  const res = await fetch(DATA_URL);
+  farmData = await res.json();
+  render();
+}
+
+document.getElementById("search").addEventListener("input", render);
+document.getElementById("filter").addEventListener("change", render);
+document.getElementById("sort").addEventListener("change", render);
+
+load();
+
 </script>
+
+
+<!-- Next Week Harvest Modal -->
+<div id="harvestModal" style="display:none; position:fixed; top:0; left:0;
+  width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1000;
+  align-items:center; justify-content:center;">
+  <div style="background:white; border-radius:12px; padding:28px;
+    width:90%; max-width:500px; max-height:80vh; overflow-y:auto;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);">
+
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+      <h3 style="margin:0; color:#2c7a3f;">📅 Next Week's Harvest</h3>
+      <button onclick="closeHarvestModal()"
+        style="background:none; border:none; font-size:20px;
+        cursor:pointer; color:#888;">✕</button>
+    </div>
+
+    <div id="harvestWeekLabel"
+      style="font-size:13px; color:#666; margin-bottom:16px; text-align:center;">
+    </div>
+
+    <div id="harvestModalContent"></div>
+
+  </div>
+</div>
+
+
+<!-- Password Modal -->
+<div id="pwModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+  background:rgba(0,0,0,0.5); z-index:1000; align-items:center; justify-content:center;">
+  <div style="background:white; border-radius:12px; padding:32px; width:90%; max-width:360px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.2); text-align:center;">
+    <div style="font-size:36px; margin-bottom:12px;">🔒</div>
+    <h3 style="margin:0 0 8px; color:#2c7a3f;">Protected Download</h3>
+    <p style="color:#666; font-size:13px; margin-bottom:20px;">Enter password to download Full History</p>
+    <input type="password" id="pwInput" placeholder="Enter password"
+      onkeydown="if(event.key==='Enter') confirmDownload()"
+      style="width:100%; padding:10px 14px; border:1.5px solid #ccc; border-radius:8px;
+        font-size:14px; box-sizing:border-box; margin-bottom:10px; outline:none;">
+    <div id="pwError" style="display:none; color:#c0392b; font-size:13px;
+      margin-bottom:10px;">❌ Incorrect password. Try again.</div>
+    <div style="display:flex; gap:10px; justify-content:center;">
+      <button onclick="cancelDownload()"
+        style="padding:10px 20px; border:1.5px solid #ccc; background:white;
+          border-radius:8px; cursor:pointer; font-size:14px; color:#666;">
+        Cancel
+      </button>
+      <button onclick="confirmDownload()"
+        style="padding:10px 20px; background:#2c7a3f; color:white;
+          border:none; border-radius:8px; cursor:pointer; font-size:14px;">
+        Download
+      </button>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>
-
