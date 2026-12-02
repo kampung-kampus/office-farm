@@ -173,7 +173,6 @@ html, body {
 .card .plot-id   { font-size: 0.7rem; opacity: 0.45; font-weight: 700; letter-spacing: 0.06em; }
 .card .plant     { font-size: 0.88rem; font-weight: 600; margin: 4px 0 2px; color: var(--cream); }
 /* ── NEW: planting date in full card ── */
-.card .card-date { font-size: 0.7rem; color: rgba(245,240,232,0.45); margin-bottom: 6px; }
 .card .status    { font-size: 0.72rem; font-weight: 600; padding: 3px 8px;
                    border-radius: 20px; display: inline-block; }
 
@@ -337,14 +336,12 @@ function compactCard(d) {
   </div>`;
 }
 
-// ── Render full card (D section) with planting date ──
+// ── Render full card (D section) — no planting date ──
 function fullCard(d) {
   const st = getStatus(d);
-  const dateStr = fmtDate(d.datePlanted);
   return `<div class="card st-${st.cls}" onclick='showModal(${JSON.stringify(d)})'>
     <div class="plot-id">${d.plot}</div>
     <div class="plant">${d.plant || "—"}</div>
-    ${dateStr ? `<div class="card-date">${dateStr}</div>` : ""}
     <span class="status ${st.cls}">${st.text}</span>
   </div>`;
 }
@@ -505,4 +502,3 @@ loadDashboard();
 </script>
 </body>
 </html>
-                        
