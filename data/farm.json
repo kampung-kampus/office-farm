@@ -109,20 +109,20 @@
   },
   "A07": {
     "plot": "A07",
-    "staff": "KK",
-    "plant": "Black eyed bean",
-    "datePlanted": "2026-11-25",
-    "estHarvest": "2027-02-08",
-    "nextManure": "2027-02-09",
-    "nextWeeding": "2027-01-02",
-    "uses": "Protein-rich legume, eaten boiled, stewed, or sprouted.",
-    "funFact": "Staple in Southern U.S. cuisine; symbol of luck on New Year’s Day.",
-    "botanical": "Vigna unguiculata",
-    "soilDrench": "",
+    "staff": "",
+    "plant": "Empty",
+    "datePlanted": "2026-12-02",
+    "estHarvest": "",
+    "nextManure": "",
+    "nextWeeding": "",
+    "uses": "",
+    "funFact": "",
+    "botanical": "",
+    "soilDrench": "2026-12-09",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/blackeyedbean1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/blackeyedbean2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/blackeyedbean3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "A08": {
