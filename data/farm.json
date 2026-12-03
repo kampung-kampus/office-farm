@@ -12,9 +12,9 @@
     "botanical": "Brassica juncea",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens3.jpg"
     ]
   },
   "A02": {
@@ -30,9 +30,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "A03": {
@@ -48,9 +48,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "A04": {
@@ -84,9 +84,9 @@
     "botanical": "Solanum melongena",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal茄子1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal茄子2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal茄子3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/brinjal3.jpg"
     ]
   },
   "A06": {
@@ -109,20 +109,20 @@
   },
   "A07": {
     "plot": "A07",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-02",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2026-12-09",
+    "staff": "Mrs Tang",
+    "plant": "Bayam (苋菜)",
+    "datePlanted": "2026-11-17",
+    "estHarvest": "2026-12-07",
+    "nextManure": "2026-12-08",
+    "nextWeeding": "2026-11-27",
+    "uses": "Leafy vegetable, eaten stir-fried or in soups. ",
+    "funFact": "Ancient grain family; leaves rich in iron and calcium",
+    "botanical": "Amaranthus",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam3.jpg"
     ]
   },
   "A08": {
@@ -138,9 +138,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "A09": {
@@ -156,9 +156,9 @@
     "botanical": "Talinum fruticosum. Note that Basella alba (Malabar spinach) is sometimes also referred to as Ceylon spinach.",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach潺1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach潺2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach潺3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach3.jpg"
     ]
   },
   "A10": {
@@ -174,9 +174,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "A11": {
@@ -192,9 +192,9 @@
     "botanical": "Talinum fruticosum. Note that Basella alba (Malabar spinach) is sometimes also referred to as Ceylon spinach.",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach潺1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach潺2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach潺3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/malabarspinach3.jpg"
     ]
   },
   "A12": {
@@ -210,9 +210,9 @@
     "botanical": "Lactuca sativa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce生1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce生2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce生3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce3.jpg"
     ]
   },
   "B01": {
@@ -228,9 +228,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "B02": {
@@ -246,9 +246,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B03": {
@@ -264,9 +264,9 @@
     "botanical": "",
     "soilDrench": "2026-11-29",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B04": {
@@ -282,9 +282,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B05": {
@@ -300,9 +300,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B06": {
@@ -318,9 +318,9 @@
     "botanical": "",
     "soilDrench": "2026-11-29",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B07": {
@@ -336,9 +336,9 @@
     "botanical": "",
     "soilDrench": "2026-11-26",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B08": {
@@ -354,9 +354,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "B09": {
@@ -372,9 +372,9 @@
     "botanical": "Brassica juncea",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens3.jpg"
     ]
   },
   "B10": {
@@ -390,9 +390,9 @@
     "botanical": "Brassica rapa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum3.jpg"
     ]
   },
   "B11": {
@@ -408,9 +408,9 @@
     "botanical": "Brassica rapa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum3.jpg"
     ]
   },
   "B12": {
@@ -426,9 +426,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "B13": {
@@ -444,9 +444,9 @@
     "botanical": "Ipomoea aquatica",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong通1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong通2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong通3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong3.jpg"
     ]
   },
   "B14": {
@@ -462,9 +462,9 @@
     "botanical": "Ipomoea aquatica",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong通1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong通2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong通3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong3.jpg"
     ]
   },
   "B15": {
@@ -480,9 +480,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B16": {
@@ -498,9 +498,9 @@
     "botanical": "",
     "soilDrench": "2026-11-28",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C01": {
@@ -516,9 +516,9 @@
     "botanical": "Brassica rapa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum3.jpg"
     ]
   },
   "C02": {
@@ -534,9 +534,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C03": {
@@ -552,9 +552,9 @@
     "botanical": "Brassica juncea",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens芥3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mustardgreens3.jpg"
     ]
   },
   "C04": {
@@ -570,9 +570,9 @@
     "botanical": "Lactuca sativa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce生1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce生2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce生3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lettuce3.jpg"
     ]
   },
   "C05": {
@@ -588,9 +588,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "C06": {
@@ -606,9 +606,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C07": {
@@ -624,9 +624,9 @@
     "botanical": "Brassica rapa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum3.jpg"
     ]
   },
   "C08": {
@@ -642,9 +642,9 @@
     "botanical": "Brassica rapa",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum心3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/choysum3.jpg"
     ]
   },
   "C09": {
@@ -660,9 +660,9 @@
     "botanical": "Brassica oleracea",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan3.jpg"
     ]
   },
   "C10": {
@@ -678,9 +678,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C11": {
@@ -696,9 +696,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C12": {
@@ -714,9 +714,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C13": {
@@ -732,9 +732,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C14": {
@@ -750,9 +750,9 @@
     "botanical": "",
     "soilDrench": "2026-11-27",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "D01": {
@@ -768,9 +768,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "D02": {
@@ -786,9 +786,9 @@
     "botanical": "Brassica oleracea",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan3.jpg"
     ]
   },
   "D03": {
@@ -804,9 +804,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "D04": {
@@ -822,9 +822,9 @@
     "botanical": "Passiflora edulis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit百香果1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit百香果2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit百香果3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit3.jpg"
     ]
   },
   "D05": {
@@ -840,9 +840,9 @@
     "botanical": "Passiflora edulis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit百香果1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit百香果2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit百香果3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/passionfruit3.jpg"
     ]
   },
   "D06": {
@@ -876,9 +876,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "D08": {
@@ -894,9 +894,9 @@
     "botanical": "Portulaca oleracea.",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane马齿苋1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane马齿苋2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane马齿苋3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/purslane3.jpg"
     ]
   },
   "E01": {
@@ -912,9 +912,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy白3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "E02": {
@@ -930,9 +930,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "E03": {
@@ -948,9 +948,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "E04": {
@@ -966,9 +966,9 @@
     "botanical": "",
     "soilDrench": "2026-12-04",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty空3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "E05": {
@@ -984,9 +984,9 @@
     "botanical": "Brassica oleracea",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan芥蓝3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan3.jpg"
     ]
   },
   "E06": {
@@ -1056,9 +1056,9 @@
     "botanical": "Acalypha hispida",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail红猫尾1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail红猫尾2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail红猫尾3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redhotcattail3.jpg"
     ]
   },
   "L1 C": {
@@ -1074,9 +1074,9 @@
     "botanical": "Piper aduncum",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico狭叶胡椒1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico狭叶胡椒2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico狭叶胡椒3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/matico3.jpg"
     ]
   },
   "L1 D": {
@@ -1092,9 +1092,9 @@
     "botanical": "Sandoricum koetjape",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol山陀儿1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol山陀儿2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol山陀儿3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/santol3.jpg"
     ]
   },
   "L1 E": {
@@ -1110,9 +1110,9 @@
     "botanical": "Vitex trifolia L",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree牡荆1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree牡荆2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree牡荆3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chinesechastetree3.jpg"
     ]
   },
   "L1 F": {
@@ -1128,9 +1128,9 @@
     "botanical": "Syzygium aqueum",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu莲雾1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu莲雾2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu莲雾3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/jambu3.jpg"
     ]
   },
   "L1 G": {
@@ -1146,9 +1146,9 @@
     "botanical": "Lawsonia inermis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna散沫花1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna散沫花2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna散沫花3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/henna3.jpg"
     ]
   },
   "L1 H": {
@@ -1164,9 +1164,9 @@
     "botanical": "Strobilanthes cusia",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell南板蓝根1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell南板蓝根2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell南板蓝根3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chineserainbell3.jpg"
     ]
   },
   "L1 I": {
@@ -1182,9 +1182,9 @@
     "botanical": "Punica granatum",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate石榴1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate石榴2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate石榴3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/promegranate3.jpg"
     ]
   },
   "L1 J": {
@@ -1200,9 +1200,9 @@
     "botanical": "Nephelium lappaceum L.",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan红毛丹1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan红毛丹2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan红毛丹3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/rambutan3.jpg"
     ]
   },
   "L1 K": {
@@ -1218,9 +1218,9 @@
     "botanical": "Backhousia citriodora ",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle柠檬香桃1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle柠檬香桃2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle柠檬香桃3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/lemonmyrtle3.jpg"
     ]
   },
   "L1 L": {
@@ -1236,9 +1236,9 @@
     "botanical": "Manilkara zapota",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku人心果1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku人心果2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku人心果3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/chiku3.jpg"
     ]
   },
   "L1 M": {
@@ -1254,9 +1254,9 @@
     "botanical": "Barleria lupulina Lindl.",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead花叶假杜鹃1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead花叶假杜鹃2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead花叶假杜鹃3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/hophead3.jpg"
     ]
   },
   "L1 N": {
@@ -1272,9 +1272,9 @@
     "botanical": "Malpighia coccigera",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly满天星1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly满天星2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly满天星3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/singaporeholly3.jpg"
     ]
   },
   "L1 O": {
@@ -1290,9 +1290,9 @@
     "botanical": "Morinda citrifolia",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni诺丽果1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni诺丽果2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni诺丽果3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/noni3.jpg"
     ]
   },
   "L1 P": {
@@ -1308,9 +1308,9 @@
     "botanical": "Pouteria campechiana",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit蛋黄果1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit蛋黄果2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit蛋黄果3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/eggfruit3.jpg"
     ]
   },
   "L14 A": {
@@ -1326,9 +1326,9 @@
     "botanical": "Moringa oleifera",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa辣木1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa辣木2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa辣木3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/moringa3.jpg"
     ]
   },
   "L14 B": {
@@ -1344,9 +1344,9 @@
     "botanical": "Flacourtia inermis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum罗比梅1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum罗比梅2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum罗比梅3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/batokoplum3.jpg"
     ]
   },
   "L14 C": {
@@ -1362,9 +1362,9 @@
     "botanical": "Theobroma cacao",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree可可树1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree可可树2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree可可树3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/cacaotree3.jpg"
     ]
   },
   "L14 D": {
@@ -1380,9 +1380,9 @@
     "botanical": "Chrysophyllum cainito",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple牛奶果1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple牛奶果2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple牛奶果3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/starapple3.jpg"
     ]
   },
   "L14 E": {
@@ -1398,9 +1398,9 @@
     "botanical": "Garcinia mangostana",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen山竹1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen山竹2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen山竹3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/mangosteen3.jpg"
     ]
   },
   "L3": {
@@ -1992,9 +1992,9 @@
     "botanical": "Cissus quadrangularis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape四棱白粉藤1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape四棱白粉藤2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape四棱白粉藤3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/veldgrape3.jpg"
     ]
   }
 }
