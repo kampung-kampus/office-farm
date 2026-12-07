@@ -218,7 +218,7 @@
   "B01": {
     "plot": "B01",
     "staff": "Mrs Tang",
-    "plant": "Bok choy (白菜)",
+    "plant": "Xiao Bai Cai 小白菜",
     "datePlanted": "",
     "estHarvest": "",
     "nextManure": "",
@@ -228,9 +228,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
     ]
   },
   "B02": {
@@ -344,7 +344,7 @@
   "B08": {
     "plot": "B08",
     "staff": "Mrs Tang",
-    "plant": "Bok choy (白菜)",
+    "plant": "Xiao Bai Cai 小白菜",
     "datePlanted": "2026-10-24",
     "estHarvest": "2026-11-23",
     "nextManure": "2026-11-24",
@@ -354,9 +354,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
     ]
   },
   "B09": {
@@ -416,7 +416,7 @@
   "B12": {
     "plot": "B12",
     "staff": "Mrs Tang",
-    "plant": "Bok choy (白菜)",
+    "plant": "Xiao Bai Cai 小白菜",
     "datePlanted": "2026-10-06",
     "estHarvest": "2026-11-05",
     "nextManure": "2026-11-06",
@@ -426,9 +426,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
     ]
   },
   "B13": {
@@ -578,7 +578,7 @@
   "C05": {
     "plot": "C05",
     "staff": "KK",
-    "plant": "Bok choy (白菜)",
+    "plant": "Xiao Bai Cai 小白菜",
     "datePlanted": "2026-11-24",
     "estHarvest": "2026-12-24",
     "nextManure": "2026-12-25",
@@ -588,9 +588,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
     ]
   },
   "C06": {
@@ -902,7 +902,7 @@
   "E01": {
     "plot": "E01",
     "staff": "Mrs Tang",
-    "plant": "Bok choy (白菜)",
+    "plant": "Xiao Bai Cai 小白菜",
     "datePlanted": "2026-11-19",
     "estHarvest": "2026-12-19",
     "nextManure": "2026-12-20",
@@ -912,9 +912,9 @@
     "botanical": "Brassica rapa subsp. chinensis",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
     ]
   },
   "E02": {
