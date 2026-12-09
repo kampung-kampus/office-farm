@@ -343,20 +343,20 @@
   },
   "B08": {
     "plot": "B08",
-    "staff": "Mrs Tang",
-    "plant": "Xiao Bai Cai 小白菜",
-    "datePlanted": "2026-10-24",
-    "estHarvest": "2026-11-23",
-    "nextManure": "2026-11-24",
-    "nextWeeding": "2026-11-08",
-    "uses": "Stir-fried or steamed vegetable.",
-    "funFact": "Tender leaves; popular in Chinese cooking.",
-    "botanical": "Brassica rapa subsp. chinensis",
-    "soilDrench": "",
+    "staff": "",
+    "plant": "Empty",
+    "datePlanted": "2026-12-10",
+    "estHarvest": "",
+    "nextManure": "",
+    "nextWeeding": "",
+    "uses": "",
+    "funFact": "",
+    "botanical": "",
+    "soilDrench": "2026-12-17",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "B09": {
