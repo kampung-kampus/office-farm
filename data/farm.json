@@ -541,20 +541,20 @@
   },
   "C03": {
     "plot": "C03",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-15",
-    "estHarvest": "",
+    "staff": "Mrs Tang",
+    "plant": "Bok choy (白菜)",
+    "datePlanted": "2026-12-10",
+    "estHarvest": "2026-12-10",
     "nextManure": "",
     "nextWeeding": "",
     "uses": "",
     "funFact": "",
     "botanical": "",
-    "soilDrench": "2026-12-22",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
     ]
   },
   "C04": {
