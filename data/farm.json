@@ -542,7 +542,7 @@
   "C03": {
     "plot": "C03",
     "staff": "Mrs Tang",
-    "plant": "Bok choy (白菜)",
+    "plant": "Xiao Bai Cai 小白菜",
     "datePlanted": "2026-12-10",
     "estHarvest": "2026-12-10",
     "nextManure": "",
@@ -552,9 +552,9 @@
     "botanical": "",
     "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bokchoy3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/xiaobaicai3.jpg"
     ]
   },
   "C04": {
