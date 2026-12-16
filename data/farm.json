@@ -91,20 +91,20 @@
   },
   "A06": {
     "plot": "A06",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-16",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2026-12-23",
+    "staff": "Mrs Tang",
+    "plant": "Laksa leaf",
+    "datePlanted": "2026-09-17",
+    "estHarvest": "2026-11-12",
+    "nextManure": "2026-11-13",
+    "nextWeeding": "2026-10-15",
+    "uses": "Flavoring herb for laksa and soups.",
+    "funFact": "Use in Vietnam by monks to lower libido",
+    "botanical": "Persicaria odorata",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/laksaleaf1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/laksaleaf2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/laksaleaf3.jpg"
     ]
   },
   "A07": {
