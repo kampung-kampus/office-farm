@@ -271,20 +271,20 @@
   },
   "B04": {
     "plot": "B04",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-18",
-    "estHarvest": "",
+    "staff": "Mrs Tang",
+    "plant": "Red Bayam",
+    "datePlanted": "2026-12-01",
+    "estHarvest": "2026-12-01",
     "nextManure": "",
     "nextWeeding": "",
     "uses": "",
     "funFact": "",
     "botanical": "",
-    "soilDrench": "2026-12-25",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redbayam1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redbayam2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/redbayam3.jpg"
     ]
   },
   "B05": {
