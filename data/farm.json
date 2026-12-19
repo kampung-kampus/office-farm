@@ -145,20 +145,20 @@
   },
   "A09": {
     "plot": "A09",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-20",
+    "staff": "Mrs Tang",
+    "plant": "Endives",
+    "datePlanted": "2026-12-17",
     "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2026-12-27",
+    "nextManure": "2027-02-01",
+    "nextWeeding": "2027-01-09",
+    "uses": "Curly endive (frisée) adds peppery, slightly bitter crunch and volume; pale inner leaves are milder.",
+    "funFact": "It’s a \"false chicory\" mix-up in grocery aisles: True endive is Cichorium endivia, whereas Belgian endive (witloof/chicons) is actually a forced shoot of Cichorium intybus—the same species behind roasted chicory-root coffee blends.",
+    "botanical": "Cichorium endivia",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/endives1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/endives2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/endives3.jpg"
     ]
   },
   "A10": {
