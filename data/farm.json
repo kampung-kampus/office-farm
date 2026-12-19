@@ -145,20 +145,20 @@
   },
   "A09": {
     "plot": "A09",
-    "staff": "Mrs Tang",
-    "plant": "Endives",
-    "datePlanted": "2026-12-17",
-    "estHarvest": "2026-12-17",
+    "staff": "",
+    "plant": "Empty",
+    "datePlanted": "2026-12-20",
+    "estHarvest": "",
     "nextManure": "",
     "nextWeeding": "",
     "uses": "",
     "funFact": "",
     "botanical": "",
-    "soilDrench": "",
+    "soilDrench": "2026-12-27",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/endives1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/endives2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/endives3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "A10": {
