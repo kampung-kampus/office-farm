@@ -865,20 +865,20 @@
   },
   "D07": {
     "plot": "D07",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-23",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2026-12-30",
+    "staff": "Mrs Tang",
+    "plant": "Sweet potato (地瓜)",
+    "datePlanted": "2026-12-03",
+    "estHarvest": "2027-04-02",
+    "nextManure": "2027-04-03",
+    "nextWeeding": "2027-02-01",
+    "uses": "Tubers eaten roasted, boiled, or fried.",
+    "funFact": "Leaves edible too; highly nutritious root crop.",
+    "botanical": "Ipomoea batatas",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/sweetpotato1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/sweetpotato2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/sweetpotato3.jpg"
     ]
   },
   "D08": {
