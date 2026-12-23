@@ -955,6 +955,24 @@
   },
   "E04": {
     "plot": "E04",
+    "staff": "Pris",
+    "plant": "Empty (空)",
+    "datePlanted": "2026-12-12",
+    "estHarvest": "",
+    "nextManure": "",
+    "nextWeeding": "",
+    "uses": "Empty plots",
+    "funFact": "",
+    "botanical": "",
+    "soilDrench": "",
+    "images": [
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+    ]
+  },
+  "E05": {
+    "plot": "E05",
     "staff": "",
     "plant": "Empty",
     "datePlanted": "2026-12-23",
@@ -969,24 +987,6 @@
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
       "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
-    ]
-  },
-  "E05": {
-    "plot": "E05",
-    "staff": "Mrs Tang",
-    "plant": "Kai lan (芥蓝)",
-    "datePlanted": "2026-11-10",
-    "estHarvest": "2026-12-25",
-    "nextManure": "2026-12-26",
-    "nextWeeding": "2026-12-03",
-    "uses": "Stir-fried or steamed vegetable",
-    "funFact": "Thick stems and leaves; flowers edible too.",
-    "botanical": "Brassica oleracea",
-    "soilDrench": "",
-    "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan3.jpg"
     ]
   },
   "E06": {
