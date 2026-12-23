@@ -415,20 +415,20 @@
   },
   "B12": {
     "plot": "B12",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2026-12-23",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2026-12-30",
+    "staff": "Mrs Tang",
+    "plant": "Bayam (苋菜)",
+    "datePlanted": "2026-12-18",
+    "estHarvest": "2027-01-07",
+    "nextManure": "2027-01-08",
+    "nextWeeding": "2026-12-28",
+    "uses": "Leafy vegetable, eaten stir-fried or in soups. ",
+    "funFact": "Ancient grain family; leaves rich in iron and calcium",
+    "botanical": "Amaranthus",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/bayam3.jpg"
     ]
   },
   "B13": {
