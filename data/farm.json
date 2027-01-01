@@ -217,20 +217,20 @@
   },
   "B01": {
     "plot": "B01",
-    "staff": "",
-    "plant": "Empty",
-    "datePlanted": "2027-01-01",
-    "estHarvest": "",
-    "nextManure": "",
-    "nextWeeding": "",
-    "uses": "",
-    "funFact": "",
-    "botanical": "",
-    "soilDrench": "2027-01-08",
+    "staff": "KK",
+    "plant": "Kang kong (通菜)",
+    "datePlanted": "2026-12-29",
+    "estHarvest": "2027-01-23",
+    "nextManure": "2027-01-24",
+    "nextWeeding": "2027-01-11",
+    "uses": "Stir-fried or boiled vegetable",
+    "funFact": "Grows in water; popular in Southeast Asia.",
+    "botanical": "Ipomoea aquatica",
+    "soilDrench": "",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kangkong3.jpg"
     ]
   },
   "B02": {
