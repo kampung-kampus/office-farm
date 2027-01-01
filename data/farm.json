@@ -649,20 +649,20 @@
   },
   "C09": {
     "plot": "C09",
-    "staff": "KK",
-    "plant": "Kai lan (芥蓝)",
-    "datePlanted": "2026-11-24",
-    "estHarvest": "2027-01-08",
-    "nextManure": "2027-01-09",
-    "nextWeeding": "2026-12-17",
-    "uses": "Stir-fried or steamed vegetable",
-    "funFact": "Thick stems and leaves; flowers edible too.",
-    "botanical": "Brassica oleracea",
-    "soilDrench": "",
+    "staff": "",
+    "plant": "Empty",
+    "datePlanted": "2027-01-01",
+    "estHarvest": "",
+    "nextManure": "",
+    "nextWeeding": "",
+    "uses": "",
+    "funFact": "",
+    "botanical": "",
+    "soilDrench": "2027-01-08",
     "images": [
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan1.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan2.jpg",
-      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/kailan3.jpg"
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty1.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty2.jpg",
+      "https://raw.githubusercontent.com/kampung-kampus/office-farm/main/images/empty3.jpg"
     ]
   },
   "C10": {
